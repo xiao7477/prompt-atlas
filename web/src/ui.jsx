@@ -64,10 +64,10 @@ export function Header({ page }) {
   </header>;
 }
 
-export function SearchField({ value, onChange, placeholder, label = placeholder }) {
+export function SearchField({ value, onChange, placeholder, label = placeholder, autoFocus }) {
   return <label className="search">
     <Search size={18} aria-hidden="true"/>
-    <input type="search" aria-label={label} placeholder={placeholder} value={value}
+    <input type="search" aria-label={label} placeholder={placeholder} value={value} autoFocus={autoFocus}
       onChange={(event) => onChange(event.target.value)}/>
   </label>;
 }

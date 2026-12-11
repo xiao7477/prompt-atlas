@@ -84,7 +84,7 @@ export function togglePreset(selected, preset, category) {
 
 export function composePresets({ selected, categories, scene, media, language }) {
   const order = new Map(categories.map((item, index) => [item.id, index]));
-  const active = selected.filter((item) => item.mediaTypes.includes(media)).sort((a, b) =>
+  const active = selected.filter((item) => !media || item.mediaTypes.includes(media)).sort((a, b) =>
     order.get(a.categoryId) - order.get(b.categoryId) || a.sortOrder - b.sortOrder || a.id.localeCompare(b.id));
   const ids = new Set(active.map((item) => item.id));
   const warnings = selected.filter((item) => !ids.has(item.id))
