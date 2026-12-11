@@ -13,13 +13,19 @@
 在 `libraries/cinelex` 目录运行以下命令，可从原始资产重新生成并渲染静帧。
 
 ```sh
-MOTION_RENDER_OUTPUT="$PWD/outputs/motion-scene" MOTION_STILL_OUTPUT="$PWD/outputs/motion-scene/preview.png" blender --background --python projects/motion-scene/render_motion.py
+MOTION_RENDER_OUTPUT="$PWD/outputs/motion-scene" \
+MOTION_STILL_OUTPUT="$PWD/outputs/motion-scene/preview.png" \
+blender --background --python projects/motion-scene/render_motion.py
 ```
 
 基于已保存场景试渲染一项运镜。
 
 ```sh
-blender --background assets/creative-presets/motion-v1/batch-v1/motion-scene-v2.blend   --python scripts/creative_preset_motion_render.py --   --models assets/creative-presets/motion-v1/model-assets/ara3d/exports/persona-v2   --plan assets/creative-presets/motion-v1/batch-v2/motion-batch-plan.json   --output outputs/motion-preview --only motion.dolly-in --draft
+blender --background assets/creative-presets/motion-v1/batch-v1/motion-scene-v2.blend \
+  --python scripts/creative_preset_motion_render.py -- \
+  --models assets/creative-presets/motion-v1/model-assets/ara3d/exports/persona-v2 \
+  --plan assets/creative-presets/motion-v1/batch-v2/motion-batch-plan.json \
+  --output outputs/motion-preview --only dolly-in --draft
 ```
 
 ## 素材来源
