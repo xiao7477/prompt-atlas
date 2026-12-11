@@ -1,40 +1,45 @@
 import React, { useMemo, useState } from 'react';
-import { Check, ChevronRight, Eye, Image, LayoutGrid, Plus, Video, X } from 'lucide-react';
+import { Check, ChevronRight, Eye, Image, LayoutGrid, Play, Plus, Video, X } from 'lucide-react';
 import { composePresets, matchesSearch, searchable, togglePreset } from './prompt-model';
 import { asset, CopyButton, Overlay, SearchField, SourceLink, Status, useLibrary } from './ui';
 
 function PresetCard({ item, selected, onSelect, onPreview }) {
+  const previewLabel = (item.video ? '播放视频 ' : '预览 ') + item.name;
   return <article className={'preset-card' + (selected ? ' selected' : '')}>
     <button className="preset-toggle" type="button" aria-pressed={selected} onClick={() => onSelect(item)}>
       {(item.image || item.video) && <span className="preset-picture">
         {item.image && <img src={asset(item.image)} alt="" width="640" height="360" loading="lazy" decoding="async" data-unchanged={item.credit?.unchangedImage || undefined}/>}
-        {item.video && <span className="video-indicator" aria-label="含视频预览"><Video size={14}/></span>}
       </span>}
       <span className="preset-caption"><span>{item.name}</span>
         <span className="selection-icon" aria-hidden="true">{selected ? <Check size={16}/> : <Plus size={16}/>}</span>
       </span>
     </button>
-    <button className="preset-preview" type="button" onClick={() => onPreview(item)} aria-label={'预览 ' + item.name}>
-      <Eye size={16}/>
+    <button className="preset-preview" type="button" onClick={() => onPreview(item)} aria-label={previewLabel} title={previewLabel}>
+      {item.video ? <Play size={16} fill="currentColor" aria-hidden="true"/> : <Eye size={16} aria-hidden="true"/>}
     </button>
   </article>;
 }
 
 function PresetPreview({ item, language, onClose }) {
+  const prompt = item.localizedPrompts?.[language] || item.prompt;
+  const credit = item.credit;
   return <Overlay label={item.name} onClose={onClose} className="preset-overlay">
     <h2>{item.name}</h2>
-    {item.video ? <video controls playsInline preload="metadata" poster={item.image ? asset(item.image) : undefined}
+    {item.video ? <video controls autoPlay loop muted playsInline poster={item.image ? asset(item.image) : undefined}
       src={asset(item.video)} aria-label={item.name + ' 运镜预览'}/> :
       item.image && <img className="preset-large" alt={item.name + ' 效果预览'} src={asset(item.image)}/>}
-    {item.credit && <div className="preset-credit">
-      {item.credit.photoModel && <span>图示 {item.credit.photoModel}</span>}
-      <SourceLink source={item.credit}/>
-      {item.credit.licenseUrl && <a className="source-link" href={item.credit.licenseUrl} target="_blank" rel="noreferrer">许可说明</a>}
-      {item.credit.modifications && <small>{item.credit.modifications}</small>}
-    </div>}
-    {item.description && <p>{item.description}</p>}
-    <pre className="prompt-copy">{item.localizedPrompts?.[language] || item.prompt}</pre>
-    <CopyButton text={item.localizedPrompts?.[language] || item.prompt} label="复制此预设"/>
+    <pre className="prompt-copy preset-prompt">{prompt}</pre>
+    <div className="preset-detail-actions">
+      <CopyButton text={prompt} label="复制此预设"/>
+      {credit && (credit.url || credit.author || credit.license || credit.modifications) && <details className="preset-attribution">
+        <summary>图片来源</summary>
+        <div className="preset-credit">
+          {credit.url ? <SourceLink source={credit}/> : <span>{[credit.author, credit.license].filter(Boolean).join(' · ')}</span>}
+          {credit.licenseUrl && <a className="source-link" href={credit.licenseUrl} target="_blank" rel="noreferrer">许可说明</a>}
+          {credit.modifications && <small>{credit.modifications}</small>}
+        </div>
+      </details>}
+    </div>
   </Overlay>;
 }
 

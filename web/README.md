@@ -16,7 +16,7 @@ npm run dev
 
 如需另行制作公开构建，运行 `ATLAS_PUBLIC_BUILD=1 npm run build -- --outDir dist-public`，输出单独保存在 `dist-public/`。
 
-如需在网页顶部提供源文件下载，在构建环境设置 `VITE_ATLAS_DOWNLOAD_URL`，值为公开的 GitHub Releases 地址。
+网页顶部的「下载源文件」会在新标签页打开 Prompt Atlas 的 GitHub Releases。可在构建环境设置 `VITE_ATLAS_DOWNLOAD_URL` 指向其他下载页。
 
 如需切换来源，可用 `ATLAS_STYLE_LIBRARY` 指定风格库，或用 `ATLAS_PROJECT_ROOT` 指定包含 `libraries/` 的项目根目录。
 

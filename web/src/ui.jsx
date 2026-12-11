@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Aperture, ArrowUpRight, Check, Copy, Download, Moon, Search, Sun, X } from 'lucide-react';
+import { Aperture, ArrowUpRight, Check, Copy, Download, Moon, Search, SlidersHorizontal, Sun, SwatchBook, X } from 'lucide-react';
 
 export const asset = (path) => new URL(path, document.baseURI).href;
 
@@ -22,7 +22,7 @@ export function useLibrary(path) {
   return state.path === path ? state : {};
 }
 
-const sourceDownloadUrl = import.meta.env.VITE_ATLAS_DOWNLOAD_URL;
+const sourceDownloadUrl = import.meta.env.VITE_ATLAS_DOWNLOAD_URL || 'https://github.com/xiao7477/prompt-atlas/releases';
 
 export function Header({ page }) {
   const [theme, setTheme] = useState(() => document.documentElement.dataset.theme || 'light');
@@ -45,14 +45,21 @@ export function Header({ page }) {
         <span><strong>Prompt Atlas</strong><small>提示词图鉴</small></span>
       </a>
       <nav className="site-nav" aria-label="主导航">
-        <a href="./cinelex.html" aria-current={page === 'cinelex' ? 'page' : undefined}>原子预设</a>
-        <a href="./" aria-current={page === 'styles' ? 'page' : undefined}>风格提示词</a>
-        {sourceDownloadUrl && <a className="source-download" href={sourceDownloadUrl} aria-label="在 GitHub 下载源文件" title="在 GitHub 下载源文件">
-          <Download size={16} aria-hidden="true"/><span>下载源文件</span>
-        </a>}
+        <a className="library-link" href="./cinelex.html" aria-current={page === 'cinelex' ? 'page' : undefined}>
+          <SlidersHorizontal size={18} aria-hidden="true"/>原子预设
+        </a>
+        <a className="library-link" href="./" aria-current={page === 'styles' ? 'page' : undefined}>
+          <SwatchBook size={18} aria-hidden="true"/>风格提示词
+        </a>
+      </nav>
+      <div className="header-actions">
+        <a className="source-download" href={sourceDownloadUrl} target="_blank" rel="noopener noreferrer"
+          aria-label="在新标签页打开 GitHub 下载源文件" title="在 GitHub 下载源文件">
+          <Download size={16} aria-hidden="true"/>下载源文件<ArrowUpRight className="download-external" size={13} aria-hidden="true"/>
+        </a>
         <button type="button" className="icon-button theme-toggle" aria-label={switchLabel} title={switchLabel}
           onClick={toggleTheme}>{dark ? <Sun size={18}/> : <Moon size={18}/>}</button>
-      </nav>
+      </div>
     </div>
   </header>;
 }
