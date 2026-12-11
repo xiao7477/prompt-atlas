@@ -243,6 +243,8 @@ function StyleEditor({ detail }) {
       </div>}
       <div className="gallery-actions">
         <SourceLink source={detail.source}/>
+        {detail.source?.license === 'CC-BY-4.0' && <a className="source-link" href="https://creativecommons.org/licenses/by/4.0/"
+          target="_blank" rel="noreferrer">{detail.source.modifications ? detail.source.modifications + ' · 许可说明' : '许可说明'}</a>}
         {detail.imageSource && <small className="style-image-credit">示例图 · {detail.imageSource.author} 生成</small>}
         {image && <a className="button secondary" href={asset(image.url)} download={image.name}>
           <Download size={16}/>{image.isPreview ? '下载示例图' : '下载原图'}

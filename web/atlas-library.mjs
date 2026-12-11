@@ -15,6 +15,8 @@ const mime = { '.json': 'application/json; charset=utf-8', '.png': 'image/png', 
 const manifestPath = /^resources\/([0-9a-f]{32})\/manifest\.json$/;
 const assetPath = /^resources\/([0-9a-f]{32})\/assets\/([0-9a-f]{32}\.(?:png|jpg|jpeg|webp))$/;
 const previewPath = /^previews\/[0-9a-f]{64}\.(?:webp|jpg|mp4)$/;
+const cookbookCredit = '提示词来源：VigoCreativeAI / VigoZhao · CC BY 4.0 中文改编';
+const verifiedCookbookStyleUrl = /^https:\/\/github\.com\/VigoZhao\/AI-Visual-Prompt-Cookbook\/tree\/b842db3a8fd7408a45946609c96482f33086d9cf\/styles\/[a-z0-9-]+$/;
 const digest = (bytes) => createHash('sha256').update(bytes).digest('hex');
 const styleImageSource = { author: 'Prompt Atlas', assetOrigin: 'original-ai-generated', redistributionAllowed: true };
 
@@ -24,6 +26,20 @@ function checkedBytes(base, name, entry) {
     throw new Error(`库索引校验失败：${name}`);
   }
   return bytes;
+}
+
+function stylePromptSource(resource) {
+  if (resource.source) return resource.source;
+  // This import batch recorded the verified Cookbook attribution in the description.
+  const lines = (resource.description ?? '').split(/\r?\n/);
+  const creditLine = lines.findIndex((line) => line.startsWith(cookbookCredit));
+  if (creditLine < 0) return undefined;
+  const url = lines[creditLine + 1]?.trim();
+  if (!url || !verifiedCookbookStyleUrl.test(url)) return undefined;
+  return {
+    url, author: 'VigoCreativeAI / VigoZhao', license: 'CC-BY-4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by/4.0/', modifications: '中文改编',
+  };
 }
 
 function styleData(json, files, thumbs, publicBuild) {
@@ -42,7 +58,8 @@ function styleData(json, files, thumbs, publicBuild) {
     if (!match) continue;
     const resource = JSON.parse(checkedBytes(styleRoot, name, entry));
     if (resource.id !== match[1] || resource.resourceType !== 'prompt') continue;
-    if (publicBuild && resource.source?.license !== 'CC-BY-4.0') {
+    const promptSource = stylePromptSource(resource);
+    if (publicBuild && promptSource?.license !== 'CC-BY-4.0') {
       throw new Error(`风格提示词缺少公开使用许可：${resource.title}`);
     }
 
@@ -86,12 +103,12 @@ function styleData(json, files, thumbs, publicBuild) {
       values: coverExample?.values || {},
       prompt: rendered.prompt,
       negativePrompt: rendered.negative,
-      source: resource.source,
+      source: promptSource,
     } : null;
     summaries.push({ ...summary, exampleCount: examples.length, coverPrompt });
     json.set(`library/styles/${resource.id}.json`, {
       ...summary, content, template, examples, gallery,
-      source: resource.source, imageSource: styleImageSource,
+      source: promptSource, imageSource: styleImageSource,
     });
   }
   summaries.sort((a, b) => b.createdAt - a.createdAt || a.title.localeCompare(b.title, 'zh-CN'));
