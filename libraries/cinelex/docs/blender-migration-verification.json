@@ -1,0 +1,20 @@
+{
+  "sceneCount": 3,
+  "scenes": [
+    {
+      "scene": "assets/creative-presets/motion-v1/batch-v1/motion-scene-v2.blend",
+      "embeddedImages": 28,
+      "externalLibraries": 0
+    },
+    {
+      "scene": "assets/creative-presets/motion-v1/review-samples-v2/motion-scene-v2.blend",
+      "embeddedImages": 30,
+      "externalLibraries": 0
+    },
+    {
+      "scene": "assets/creative-presets/motion-v1/review-samples-v3/motion-scene-v2.blend",
+      "embeddedImages": 28,
+      "externalLibraries": 0
+    }
+  ]
+}

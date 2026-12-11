@@ -1,0 +1,5072 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "workbench.camera-and-motion",
+  "name": "摄影机与拍摄视角原子预设库",
+  "version": "1.0.0",
+  "languageDefault": "en",
+  "presetCount": 182,
+  "categories": [
+    {
+      "id": "camera",
+      "name": "相机",
+      "englishName": "Camera",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "selectionMode": "single",
+      "defaultSelection": null,
+      "subcategories": [
+        {
+          "id": "cinema",
+          "name": "数字电影摄影机"
+        },
+        {
+          "id": "film_camera",
+          "name": "胶片电影摄影机"
+        },
+        {
+          "id": "still_camera",
+          "name": "摄影相机"
+        },
+        {
+          "id": "consumer",
+          "name": "消费级与特殊摄像设备"
+        }
+      ]
+    },
+    {
+      "id": "film",
+      "name": "胶片",
+      "englishName": "Film",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "selectionMode": "grouped-single",
+      "defaultSelection": null,
+      "subcategories": [
+        {
+          "id": "stock",
+          "name": "胶片型号 / 色彩特征"
+        },
+        {
+          "id": "format",
+          "name": "胶片规格 / 颗粒质感"
+        }
+      ]
+    },
+    {
+      "id": "lens",
+      "name": "镜头",
+      "englishName": "Lens",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "selectionMode": "single",
+      "defaultSelection": null,
+      "subcategories": [
+        {
+          "id": "optical",
+          "name": "通用光学类型"
+        },
+        {
+          "id": "series",
+          "name": "镜头系列"
+        },
+        {
+          "id": "special",
+          "name": "特殊光学类型"
+        }
+      ]
+    },
+    {
+      "id": "focal_length",
+      "name": "焦距",
+      "englishName": "Focal Length",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "selectionMode": "single",
+      "defaultSelection": null,
+      "subcategories": [
+        {
+          "id": "focal",
+          "name": "等效焦距"
+        }
+      ]
+    },
+    {
+      "id": "aperture",
+      "name": "光圈",
+      "englishName": "Aperture",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "selectionMode": "single",
+      "defaultSelection": null,
+      "subcategories": [
+        {
+          "id": "aperture",
+          "name": "光圈值"
+        }
+      ]
+    },
+    {
+      "id": "angle",
+      "name": "拍摄角度",
+      "englishName": "Camera Angle",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "selectionMode": "grouped-single",
+      "defaultSelection": null,
+      "subcategories": [
+        {
+          "id": "height",
+          "name": "机位高度与俯仰角"
+        },
+        {
+          "id": "azimuth",
+          "name": "主体相对方位"
+        },
+        {
+          "id": "roll",
+          "name": "画面横滚"
+        },
+        {
+          "id": "viewpoint",
+          "name": "主观与特殊视点"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "name": "运镜",
+      "englishName": "Camera Movement",
+      "mediaTypes": [
+        "video"
+      ],
+      "selectionMode": "single",
+      "defaultSelection": null,
+      "subcategories": [
+        {
+          "id": "fixed",
+          "name": "固定"
+        },
+        {
+          "id": "rotation",
+          "name": "相机转动"
+        },
+        {
+          "id": "translation",
+          "name": "物理位移"
+        },
+        {
+          "id": "orbit",
+          "name": "弧形与环绕"
+        },
+        {
+          "id": "tracking",
+          "name": "跟拍"
+        },
+        {
+          "id": "operator",
+          "name": "操作方式"
+        },
+        {
+          "id": "optical",
+          "name": "通用光学类型"
+        },
+        {
+          "id": "compound",
+          "name": "复合运镜"
+        },
+        {
+          "id": "aerial",
+          "name": "摇臂与航拍"
+        },
+        {
+          "id": "special",
+          "name": "特殊效果"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "id": "camera.alexa-35",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "cinema",
+      "name": "ARRI ALEXA 35",
+      "englishName": "ARRI ALEXA 35",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "ARRI ALEXA 35-inspired cinematic rendering, refined tonal gradation, natural color separation and gently transitioning highlights",
+      "localizedPrompts": {
+        "en": "ARRI ALEXA 35-inspired cinematic rendering, refined tonal gradation, natural color separation and gently transitioning highlights",
+        "zh-CN": "ARRI ALEXA 35 电影影像观感，细腻影调层次、自然色彩分离与柔和的高光过渡"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 1,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.alexa-mini-lf",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "cinema",
+      "name": "ARRI ALEXA Mini LF",
+      "englishName": "ARRI ALEXA Mini LF",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "ARRI ALEXA Mini LF-inspired large-format cinema image, smooth tonal transitions, natural skin color and controlled highlight detail",
+      "localizedPrompts": {
+        "en": "ARRI ALEXA Mini LF-inspired large-format cinema image, smooth tonal transitions, natural skin color and controlled highlight detail",
+        "zh-CN": "ARRI ALEXA Mini LF 大画幅电影影像观感，平滑影调过渡、自然肤色与受控高光细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 2,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.alexa-65",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "cinema",
+      "name": "ARRI ALEXA 65",
+      "englishName": "ARRI ALEXA 65",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "ARRI ALEXA 65-inspired large-format cinematic image, expansive spatial clarity and fine tonal detail",
+      "localizedPrompts": {
+        "en": "ARRI ALEXA 65-inspired large-format cinematic image, expansive spatial clarity and fine tonal detail",
+        "zh-CN": "ARRI ALEXA 65 大画幅电影影像观感，开阔的空间表现与细腻影调细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 3,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.sony-venice-2",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "cinema",
+      "name": "Sony VENICE 2",
+      "englishName": "Sony VENICE 2",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Sony VENICE 2-inspired digital cinema image, clean color separation, subtle skin tonalities and detailed shadows",
+      "localizedPrompts": {
+        "en": "Sony VENICE 2-inspired digital cinema image, clean color separation, subtle skin tonalities and detailed shadows",
+        "zh-CN": "Sony VENICE 2 数字电影影像观感，清晰色彩分离、细腻肤色层次和暗部细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 4,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.red-v-raptor",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "cinema",
+      "name": "RED V-RAPTOR",
+      "englishName": "RED V-RAPTOR",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "RED V-RAPTOR-inspired digital cinema rendering, crisp fine textures and precise edge detail",
+      "localizedPrompts": {
+        "en": "RED V-RAPTOR-inspired digital cinema rendering, crisp fine textures and precise edge detail",
+        "zh-CN": "RED V-RAPTOR 数字电影影像观感，清晰细微纹理与精确边缘细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 5,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.red-komodo",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "cinema",
+      "name": "RED KOMODO",
+      "englishName": "RED KOMODO",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "RED KOMODO-inspired compact cinema camera image, defined detail and clean contemporary digital rendering",
+      "localizedPrompts": {
+        "en": "RED KOMODO-inspired compact cinema camera image, defined detail and clean contemporary digital rendering",
+        "zh-CN": "RED KOMODO 小型电影机影像观感，明确细节与干净的现代数字影像"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 6,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.canon-c300-iii",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "cinema",
+      "name": "Canon EOS C300 Mark III",
+      "englishName": "Canon EOS C300 Mark III",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Canon EOS C300 Mark III-inspired cinema image, pleasing skin tones and balanced shadow-to-highlight transitions",
+      "localizedPrompts": {
+        "en": "Canon EOS C300 Mark III-inspired cinema image, pleasing skin tones and balanced shadow-to-highlight transitions",
+        "zh-CN": "Canon EOS C300 Mark III 电影影像观感，舒适肤色与均衡明暗过渡"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 7,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.blackmagic-ursa",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "cinema",
+      "name": "Blackmagic URSA Mini Pro",
+      "englishName": "Blackmagic URSA Mini Pro",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Blackmagic URSA Mini Pro-inspired digital cinema look, substantial tonal detail and natural texture",
+      "localizedPrompts": {
+        "en": "Blackmagic URSA Mini Pro-inspired digital cinema look, substantial tonal detail and natural texture",
+        "zh-CN": "Blackmagic URSA Mini Pro 数字电影观感，丰富影调细节与自然纹理"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 8,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.sony-fx3",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "cinema",
+      "name": "Sony FX3",
+      "englishName": "Sony FX3",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Sony FX3-inspired compact full-frame cinema image, clean digital tonality and expressive shadow detail",
+      "localizedPrompts": {
+        "en": "Sony FX3-inspired compact full-frame cinema image, clean digital tonality and expressive shadow detail",
+        "zh-CN": "Sony FX3 紧凑全画幅电影影像观感，干净数字影调与丰富暗部表现"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 9,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.arriflex-435",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "film_camera",
+      "name": "ARRIFLEX 435",
+      "englishName": "ARRIFLEX 435",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "ARRIFLEX 435-style 35mm motion-picture capture, organic photochemical image character",
+      "localizedPrompts": {
+        "en": "ARRIFLEX 435-style 35mm motion-picture capture, organic photochemical image character",
+        "zh-CN": "ARRIFLEX 435 风格的 35mm 电影摄影观感，自然的光化学成像质感"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 10,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.arriflex-416",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "film_camera",
+      "name": "ARRIFLEX 416",
+      "englishName": "ARRIFLEX 416",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "ARRIFLEX 416-style Super 16 motion-picture capture, tactile analog image character",
+      "localizedPrompts": {
+        "en": "ARRIFLEX 416-style Super 16 motion-picture capture, tactile analog image character",
+        "zh-CN": "ARRIFLEX 416 风格的 Super16 电影摄影观感，富有触感的模拟影像特征"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 11,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.panavision-panaflex",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "film_camera",
+      "name": "Panavision Panaflex",
+      "englishName": "Panavision Panaflex",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Panavision Panaflex-style 35mm film camera capture, classic photochemical cinema rendering",
+      "localizedPrompts": {
+        "en": "Panavision Panaflex-style 35mm film camera capture, classic photochemical cinema rendering",
+        "zh-CN": "Panavision Panaflex 风格的 35mm 胶片摄影观感，经典光化学电影成像"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 12,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.imax-15-perf",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "film_camera",
+      "name": "IMAX 15/70 胶片摄影机",
+      "englishName": "IMAX 15-perf 65mm Camera",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "IMAX 15-perf 65mm film capture aesthetic, immense spatial detail and an expansive large-format image",
+      "localizedPrompts": {
+        "en": "IMAX 15-perf 65mm film capture aesthetic, immense spatial detail and an expansive large-format image",
+        "zh-CN": "IMAX 15 齿孔 65mm 胶片摄影观感，宏大的空间表现与大画幅细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 13,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.bolex-h16",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "film_camera",
+      "name": "Bolex H16",
+      "englishName": "Bolex H16",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Bolex H16-style 16mm analog movie camera capture, intimate archival film character",
+      "localizedPrompts": {
+        "en": "Bolex H16-style 16mm analog movie camera capture, intimate archival film character",
+        "zh-CN": "Bolex H16 风格的 16mm 模拟电影摄影观感，亲密而有档案影像气质"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 14,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.super8-camera",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "film_camera",
+      "name": "Super 8 家用电影机",
+      "englishName": "Super 8 Movie Camera",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Super 8 home-movie camera aesthetic, informal small-gauge analog capture",
+      "localizedPrompts": {
+        "en": "Super 8 home-movie camera aesthetic, informal small-gauge analog capture",
+        "zh-CN": "Super8 家用电影机观感，随性的小画幅模拟摄影质感"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 15,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.hasselblad-x2d",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "still_camera",
+      "name": "Hasselblad X2D",
+      "englishName": "Hasselblad X2D",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Hasselblad X2D-inspired medium-format photographic rendering, subtle tonal separation and refined texture detail",
+      "localizedPrompts": {
+        "en": "Hasselblad X2D-inspired medium-format photographic rendering, subtle tonal separation and refined texture detail",
+        "zh-CN": "哈苏 X2D 中画幅摄影观感，细微影调分离与精致纹理细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 16,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.fujifilm-gfx",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "still_camera",
+      "name": "Fujifilm GFX",
+      "englishName": "Fujifilm GFX",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Fujifilm GFX-inspired medium-format photography, rich tonal gradation and finely rendered surfaces",
+      "localizedPrompts": {
+        "en": "Fujifilm GFX-inspired medium-format photography, rich tonal gradation and finely rendered surfaces",
+        "zh-CN": "富士 GFX 中画幅摄影观感，丰富影调过渡与细腻表面纹理"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 17,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.leica-m6",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "still_camera",
+      "name": "Leica M6",
+      "englishName": "Leica M6",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Leica M6-style 35mm analog rangefinder photography, understated documentary image character",
+      "localizedPrompts": {
+        "en": "Leica M6-style 35mm analog rangefinder photography, understated documentary image character",
+        "zh-CN": "徕卡 M6 风格的 35mm 胶片旁轴摄影观感，克制的纪实影像气质"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 18,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.canon-5d-iii",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "still_camera",
+      "name": "Canon EOS 5D Mark III",
+      "englishName": "Canon EOS 5D Mark III",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Canon EOS 5D Mark III-inspired full-frame DSLR photography, balanced color and natural portrait tonality",
+      "localizedPrompts": {
+        "en": "Canon EOS 5D Mark III-inspired full-frame DSLR photography, balanced color and natural portrait tonality",
+        "zh-CN": "佳能 EOS 5D Mark III 全画幅单反摄影观感，均衡色彩与自然人像影调"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 19,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.sony-a7r-v",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "still_camera",
+      "name": "Sony A7R V",
+      "englishName": "Sony A7R V",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Sony A7R V-inspired high-resolution full-frame photographic rendering, precisely defined fine detail",
+      "localizedPrompts": {
+        "en": "Sony A7R V-inspired high-resolution full-frame photographic rendering, precisely defined fine detail",
+        "zh-CN": "Sony A7R V 高分辨率全画幅摄影观感，精确而清晰的细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 20,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.polaroid-sx70",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "still_camera",
+      "name": "Polaroid SX-70",
+      "englishName": "Polaroid SX-70",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Polaroid SX-70 instant-photography aesthetic, gentle optical softness and subtle integral-film color variation, borderless image",
+      "localizedPrompts": {
+        "en": "Polaroid SX-70 instant-photography aesthetic, gentle optical softness and subtle integral-film color variation, borderless image",
+        "zh-CN": "宝丽来 SX-70 即时成像观感，柔和光学表现与轻微色彩偏移，不添加相纸边框"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 21,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.mini-dv",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "consumer",
+      "name": "MiniDV 数码摄像机",
+      "englishName": "MiniDV Camcorder",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "MiniDV home-video aesthetic, early digital video texture, modest dynamic range and visible compression artifacts",
+      "localizedPrompts": {
+        "en": "MiniDV home-video aesthetic, early digital video texture, modest dynamic range and visible compression artifacts",
+        "zh-CN": "MiniDV 家用摄像机观感，早期数字视频纹理、有限动态范围与可见压缩痕迹"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 22,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.vhs",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "consumer",
+      "name": "VHS 家用摄像机",
+      "englishName": "VHS Camcorder",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "VHS camcorder footage aesthetic, soft low-resolution detail, faint chroma bleed and analog tape noise",
+      "localizedPrompts": {
+        "en": "VHS camcorder footage aesthetic, soft low-resolution detail, faint chroma bleed and analog tape noise",
+        "zh-CN": "VHS 家用摄像机影像观感，柔软低分辨率细节、轻微色彩渗漏与模拟磁带噪声"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 23,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.ccd-compact",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "consumer",
+      "name": "复古 CCD 卡片机",
+      "englishName": "Vintage CCD Compact",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "early-2000s compact digital camera aesthetic, compact-camera tonal rendering and modest digital noise",
+      "localizedPrompts": {
+        "en": "early-2000s compact digital camera aesthetic, compact-camera tonal rendering and modest digital noise",
+        "zh-CN": "千禧年代 CCD 卡片机观感，早期便携数码相机影调与轻微数字噪点"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 24,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.action-camera",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "consumer",
+      "name": "运动相机",
+      "englishName": "Action Camera",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "action-camera capture aesthetic, clear portable digital video rendering and energetic everyday realism",
+      "localizedPrompts": {
+        "en": "action-camera capture aesthetic, clear portable digital video rendering and energetic everyday realism",
+        "zh-CN": "运动相机影像观感，清晰便携式数字视频质感与富有活力的真实感"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 25,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.smartphone",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "consumer",
+      "name": "智能手机摄影",
+      "englishName": "Smartphone Camera",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "modern smartphone photography aesthetic, computationally balanced exposure and crisp everyday image detail",
+      "localizedPrompts": {
+        "en": "modern smartphone photography aesthetic, computationally balanced exposure and crisp everyday image detail",
+        "zh-CN": "现代手机摄影观感，计算摄影式均衡曝光与清晰日常影像细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 26,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "camera.cctv",
+      "version": 1,
+      "categoryId": "camera",
+      "subcategoryId": "consumer",
+      "name": "监控摄像机",
+      "englishName": "CCTV Camera",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "security-camera footage aesthetic, utilitarian low-bitrate imagery with subdued detail and compression noise, no timestamp overlay",
+      "localizedPrompts": {
+        "en": "security-camera footage aesthetic, utilitarian low-bitrate imagery with subdued detail and compression noise, no timestamp overlay",
+        "zh-CN": "监控摄像机影像观感，实用低码率成像、较弱细节和压缩噪声，不添加时间戳"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 27,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.vision3-50d",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak VISION3 50D",
+      "englishName": "Kodak VISION3 50D 5203",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak VISION3 50D-inspired daylight negative film look, very fine grain, clean colors and gentle highlight transitions",
+      "localizedPrompts": {
+        "en": "Kodak VISION3 50D-inspired daylight negative film look, very fine grain, clean colors and gentle highlight transitions",
+        "zh-CN": "柯达 VISION3 50D 日光型电影负片观感，极细颗粒、干净色彩与柔和高光过渡"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 1,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.vision3-250d",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak VISION3 250D",
+      "englishName": "Kodak VISION3 250D 5207",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak VISION3 250D-inspired daylight cinema negative, restrained organic grain, natural color and wide tonal latitude",
+      "localizedPrompts": {
+        "en": "Kodak VISION3 250D-inspired daylight cinema negative, restrained organic grain, natural color and wide tonal latitude",
+        "zh-CN": "柯达 VISION3 250D 日光电影负片观感，克制的自然颗粒、自然色彩与丰富影调"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 2,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.vision3-200t",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak VISION3 200T",
+      "englishName": "Kodak VISION3 200T 5213",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak VISION3 200T-inspired tungsten-balanced film look, fine grain, subtle warm-light tonal transitions and natural midtones",
+      "localizedPrompts": {
+        "en": "Kodak VISION3 200T-inspired tungsten-balanced film look, fine grain, subtle warm-light tonal transitions and natural midtones",
+        "zh-CN": "柯达 VISION3 200T 钨丝灯型电影负片观感，细颗粒、细腻暖光过渡与自然中间调"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 3,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.vision3-500t",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak VISION3 500T",
+      "englishName": "Kodak VISION3 500T 5219",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak VISION3 500T-inspired tungsten negative look, visible fine-to-moderate grain, nuanced shadow tones and rounded highlight response",
+      "localizedPrompts": {
+        "en": "Kodak VISION3 500T-inspired tungsten negative look, visible fine-to-moderate grain, nuanced shadow tones and rounded highlight response",
+        "zh-CN": "柯达 VISION3 500T 钨丝灯型电影负片观感，细至中等颗粒、丰富暗部层次及圆润高光响应"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 4,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.ektachrome-100d",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak EKTACHROME 100D",
+      "englishName": "Kodak EKTACHROME 100D 5294",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "EKTACHROME 100D-inspired color reversal film, crisp tonal separation, vivid clean colors and fine grain",
+      "localizedPrompts": {
+        "en": "EKTACHROME 100D-inspired color reversal film, crisp tonal separation, vivid clean colors and fine grain",
+        "zh-CN": "柯达 EKTACHROME 100D 彩色反转片观感，鲜明影调分离、明净饱和色彩与细颗粒"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 5,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.double-x",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak EASTMAN DOUBLE-X",
+      "englishName": "Kodak EASTMAN DOUBLE-X 5222",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "EASTMAN DOUBLE-X-inspired black-and-white cinema negative, expressive grayscale, pronounced organic grain and rich blacks",
+      "localizedPrompts": {
+        "en": "EASTMAN DOUBLE-X-inspired black-and-white cinema negative, expressive grayscale, pronounced organic grain and rich blacks",
+        "zh-CN": "柯达 DOUBLE-X 黑白电影负片观感，富表现力的灰阶、明显自然颗粒与浓郁黑色"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 6,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.tri-x-7266",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak TRI-X 7266",
+      "englishName": "Kodak TRI-X 7266 Reversal",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak TRI-X 7266-inspired black-and-white reversal movie film, assertive contrast and tactile grain",
+      "localizedPrompts": {
+        "en": "Kodak TRI-X 7266-inspired black-and-white reversal movie film, assertive contrast and tactile grain",
+        "zh-CN": "柯达 TRI-X 7266 黑白电影反转片观感，鲜明对比与富有触感的颗粒"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 7,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.portra-160",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak Portra 160",
+      "englishName": "Kodak Portra 160",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak Portra 160-inspired color negative, delicate fine grain, restrained saturation and smooth natural skin tones",
+      "localizedPrompts": {
+        "en": "Kodak Portra 160-inspired color negative, delicate fine grain, restrained saturation and smooth natural skin tones",
+        "zh-CN": "柯达 Portra 160 彩色负片观感，细腻颗粒、克制饱和度与平滑自然肤色"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 8,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.portra-400",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak Portra 400",
+      "englishName": "Kodak Portra 400",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak Portra 400-inspired color negative, gentle pastel-leaning colors, natural skin tones and fine organic grain",
+      "localizedPrompts": {
+        "en": "Kodak Portra 400-inspired color negative, gentle pastel-leaning colors, natural skin tones and fine organic grain",
+        "zh-CN": "柯达 Portra 400 彩色负片观感，柔和偏浅柔色彩、自然肤色与细致颗粒"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 9,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.portra-800",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak Portra 800",
+      "englishName": "Kodak Portra 800",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak Portra 800-inspired high-speed color negative, natural skin tonality, visible film grain and softly transitioning shadows",
+      "localizedPrompts": {
+        "en": "Kodak Portra 800-inspired high-speed color negative, natural skin tonality, visible film grain and softly transitioning shadows",
+        "zh-CN": "柯达 Portra 800 高感彩色负片观感，自然肤色、可见胶片颗粒与柔和暗部过渡"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 10,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.ektar-100",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak Ektar 100",
+      "englishName": "Kodak Ektar 100",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak Ektar 100-inspired color negative, vivid chroma, very fine grain and crisp color differentiation",
+      "localizedPrompts": {
+        "en": "Kodak Ektar 100-inspired color negative, vivid chroma, very fine grain and crisp color differentiation",
+        "zh-CN": "柯达 Ektar 100 彩色负片观感，鲜艳色彩、极细颗粒与清晰色彩区分"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 11,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.gold-200",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak Gold 200",
+      "englishName": "Kodak Gold 200",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak Gold 200-inspired consumer film, pleasantly warm color bias, lively yellows and visible fine grain",
+      "localizedPrompts": {
+        "en": "Kodak Gold 200-inspired consumer film, pleasantly warm color bias, lively yellows and visible fine grain",
+        "zh-CN": "柯达 Gold 200 家用彩色胶片观感，舒适暖色倾向、活泼黄色与可见细颗粒"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 12,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.ultramax-400",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak UltraMax 400",
+      "englishName": "Kodak UltraMax 400",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak UltraMax 400-inspired consumer color negative, punchy everyday colors and moderately visible grain",
+      "localizedPrompts": {
+        "en": "Kodak UltraMax 400-inspired consumer color negative, punchy everyday colors and moderately visible grain",
+        "zh-CN": "柯达 UltraMax 400 家用彩色负片观感，鲜明日常色彩与中等可见颗粒"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 13,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.tri-x-400",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak TRI-X 400",
+      "englishName": "Kodak TRI-X 400",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak TRI-X 400-inspired monochrome photographic film, strong midtone texture, characteristic grain and deep blacks",
+      "localizedPrompts": {
+        "en": "Kodak TRI-X 400-inspired monochrome photographic film, strong midtone texture, characteristic grain and deep blacks",
+        "zh-CN": "柯达 TRI-X 400 黑白摄影胶片观感，强烈中间调纹理、标志性颗粒与深黑色"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 14,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.tmax-100",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Kodak T-MAX 100",
+      "englishName": "Kodak T-MAX 100",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Kodak T-MAX 100-inspired black-and-white negative, very fine grain, precise grayscale and clean fine detail",
+      "localizedPrompts": {
+        "en": "Kodak T-MAX 100-inspired black-and-white negative, very fine grain, precise grayscale and clean fine detail",
+        "zh-CN": "柯达 T-MAX 100 黑白负片观感，极细颗粒、精细灰阶与干净细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 15,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.fuji-velvia-50",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Fujifilm Velvia 50",
+      "englishName": "Fujifilm Velvia 50",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Fujichrome Velvia 50-inspired color reversal film, intensely saturated colors, crisp tonal contrast and fine grain",
+      "localizedPrompts": {
+        "en": "Fujichrome Velvia 50-inspired color reversal film, intensely saturated colors, crisp tonal contrast and fine grain",
+        "zh-CN": "富士 Velvia 50 彩色反转片观感，高饱和色彩、清晰影调对比与细颗粒"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 16,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.fuji-provia-100f",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Fujifilm Provia 100F",
+      "englishName": "Fujifilm Provia 100F",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Fujichrome Provia 100F-inspired slide film, balanced vivid colors, restrained grain and clear tonal definition",
+      "localizedPrompts": {
+        "en": "Fujichrome Provia 100F-inspired slide film, balanced vivid colors, restrained grain and clear tonal definition",
+        "zh-CN": "富士 Provia 100F 彩色反转片观感，均衡鲜明的色彩、克制颗粒与清晰影调"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 17,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.fuji-pro400h",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Fujifilm Pro 400H",
+      "englishName": "Fujifilm Pro 400H",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Fujifilm Pro 400H-inspired film look, airy subdued colors, delicate cool-green accents and gentle contrast",
+      "localizedPrompts": {
+        "en": "Fujifilm Pro 400H-inspired film look, airy subdued colors, delicate cool-green accents and gentle contrast",
+        "zh-CN": "富士 Pro 400H 胶片观感，通透克制的色彩、细微冷绿色倾向与柔和对比"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 18,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.cinestill-800t",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "CineStill 800T",
+      "englishName": "CineStill 800T",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "CineStill 800T-inspired tungsten film look, organic grain and localized reddish halation around intense point highlights",
+      "localizedPrompts": {
+        "en": "CineStill 800T-inspired tungsten film look, organic grain and localized reddish halation around intense point highlights",
+        "zh-CN": "CineStill 800T 钨丝灯型胶片观感，自然颗粒与强烈点状高光周围的局部红色光晕"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 19,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.ilford-hp5",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Ilford HP5 Plus 400",
+      "englishName": "Ilford HP5 Plus 400",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Ilford HP5 Plus-inspired monochrome film, flexible gray tonalities, visible organic grain and classic documentary contrast",
+      "localizedPrompts": {
+        "en": "Ilford HP5 Plus-inspired monochrome film, flexible gray tonalities, visible organic grain and classic documentary contrast",
+        "zh-CN": "伊尔福 HP5 Plus 黑白胶片观感，丰富灰阶、可见自然颗粒与经典纪实对比"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 20,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.ilford-delta-3200",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "stock",
+      "name": "Ilford Delta 3200",
+      "englishName": "Ilford Delta 3200",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Ilford Delta 3200-inspired high-speed black-and-white film, prominent irregular grain and textured low-light tonalities",
+      "localizedPrompts": {
+        "en": "Ilford Delta 3200-inspired high-speed black-and-white film, prominent irregular grain and textured low-light tonalities",
+        "zh-CN": "伊尔福 Delta 3200 高感黑白胶片观感，明显不规则颗粒与富有纹理的低光影调"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 21,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.super8",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "format",
+      "name": "Super 8 胶片质感",
+      "englishName": "Super 8 Film Texture",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Super 8 small-gauge film texture, conspicuous organic grain and slightly soft fine detail",
+      "localizedPrompts": {
+        "en": "Super 8 small-gauge film texture, conspicuous organic grain and slightly soft fine detail",
+        "zh-CN": "Super8 小画幅胶片质感，明显自然颗粒与略柔的细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 22,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.16mm",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "format",
+      "name": "16mm 胶片质感",
+      "englishName": "16mm Film Texture",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "16mm motion-picture film texture, visible fine-to-moderate grain and tactile analog detail",
+      "localizedPrompts": {
+        "en": "16mm motion-picture film texture, visible fine-to-moderate grain and tactile analog detail",
+        "zh-CN": "16mm 电影胶片质感，可见细至中等颗粒与富有触感的模拟细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 23,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.35mm",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "format",
+      "name": "35mm 胶片质感",
+      "englishName": "35mm Film Texture",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "35mm motion-picture film texture, balanced organic grain and well-resolved analog detail",
+      "localizedPrompts": {
+        "en": "35mm motion-picture film texture, balanced organic grain and well-resolved analog detail",
+        "zh-CN": "35mm 电影胶片质感，均衡自然颗粒与细致模拟细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 24,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.65mm",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "format",
+      "name": "65mm 胶片质感",
+      "englishName": "65mm Film Texture",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "65mm large-format motion-picture film texture, refined apparent grain and finely resolved analog detail",
+      "localizedPrompts": {
+        "en": "65mm large-format motion-picture film texture, refined apparent grain and finely resolved analog detail",
+        "zh-CN": "65mm 大画幅电影胶片质感，细腻可见颗粒与精细模拟细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 25,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "film.instant",
+      "version": 1,
+      "categoryId": "film",
+      "subcategoryId": "format",
+      "name": "即时成像胶片",
+      "englishName": "Instant Film Texture",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "integral instant-film texture, gentle softness and subtle photochemical color variation, without a printed border",
+      "localizedPrompts": {
+        "en": "integral instant-film texture, gentle softness and subtle photochemical color variation, without a printed border",
+        "zh-CN": "即时成像胶片质感，柔和细节与细微光化学色彩变化，不添加相纸边框"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 26,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.spherical",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "optical",
+      "name": "标准球面镜头",
+      "englishName": "Spherical Lens",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "spherical lens rendering, natural optical geometry and conventional out-of-focus highlights",
+      "localizedPrompts": {
+        "en": "spherical lens rendering, natural optical geometry and conventional out-of-focus highlights",
+        "zh-CN": "标准球面镜头成像，自然光学几何与常规焦外高光"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 1,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.modern-prime",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "optical",
+      "name": "现代电影定焦镜头",
+      "englishName": "Modern Cinema Prime",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "modern cinema prime lens rendering, controlled optical aberrations, clean edge definition and neutral optical character",
+      "localizedPrompts": {
+        "en": "modern cinema prime lens rendering, controlled optical aberrations, clean edge definition and neutral optical character",
+        "zh-CN": "现代电影定焦镜头成像，受控像差、干净边缘与中性光学特征"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 2,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.vintage-prime",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "optical",
+      "name": "复古电影定焦镜头",
+      "englishName": "Vintage Cinema Prime",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "vintage cinema prime rendering, gently softened microcontrast and subtle optical imperfections",
+      "localizedPrompts": {
+        "en": "vintage cinema prime rendering, gently softened microcontrast and subtle optical imperfections",
+        "zh-CN": "复古电影定焦成像，略柔的微反差与细微光学瑕疵"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 3,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.anamorphic",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "optical",
+      "name": "变形宽银幕镜头",
+      "englishName": "Anamorphic Lens",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "anamorphic lens rendering, oval out-of-focus highlights and subtle horizontal flare when bright sources enter the lens",
+      "localizedPrompts": {
+        "en": "anamorphic lens rendering, oval out-of-focus highlights and subtle horizontal flare when bright sources enter the lens",
+        "zh-CN": "变形宽银幕镜头成像，椭圆形焦外高光，强光入镜时出现细微水平眩光"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 4,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.vintage-anamorphic",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "optical",
+      "name": "复古变形宽银幕镜头",
+      "englishName": "Vintage Anamorphic",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "vintage anamorphic optics, organic edge softness, oval bokeh and imperfect streak flares where motivated by light sources",
+      "localizedPrompts": {
+        "en": "vintage anamorphic optics, organic edge softness, oval bokeh and imperfect streak flares where motivated by light sources",
+        "zh-CN": "复古变形宽银幕光学成像，自然边缘柔化、椭圆散景与有光源依据的不规则条状眩光"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 5,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.cooke-speed-panchro",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "series",
+      "name": "Cooke Speed Panchro",
+      "englishName": "Cooke Speed Panchro",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Cooke Speed Panchro-inspired vintage spherical rendering, gentle contrast, soft highlight transitions and organic texture",
+      "localizedPrompts": {
+        "en": "Cooke Speed Panchro-inspired vintage spherical rendering, gentle contrast, soft highlight transitions and organic texture",
+        "zh-CN": "Cooke Speed Panchro 复古球面成像观感，柔和反差、高光过渡与自然纹理"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 6,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.cooke-s4",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "series",
+      "name": "Cooke S4/i",
+      "englishName": "Cooke S4/i",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Cooke S4/i-inspired cinema prime look, smooth tonal rendering, pleasing skin texture and graceful focus transitions",
+      "localizedPrompts": {
+        "en": "Cooke S4/i-inspired cinema prime look, smooth tonal rendering, pleasing skin texture and graceful focus transitions",
+        "zh-CN": "Cooke S4/i 电影定焦观感，平滑影调、舒适肤质与自然对焦过渡"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 7,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.zeiss-master-prime",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "series",
+      "name": "ZEISS Master Prime",
+      "englishName": "ZEISS Master Prime",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "ZEISS Master Prime-inspired spherical optics, precise detail, controlled aberrations and clean optical contrast",
+      "localizedPrompts": {
+        "en": "ZEISS Master Prime-inspired spherical optics, precise detail, controlled aberrations and clean optical contrast",
+        "zh-CN": "蔡司 Master Prime 球面光学观感，精确细节、受控像差与干净光学反差"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 8,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.zeiss-super-speed",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "series",
+      "name": "ZEISS Super Speed",
+      "englishName": "ZEISS Super Speed",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "ZEISS Super Speed-inspired vintage cinema optics, expressive microcontrast and gently imperfect focus transitions",
+      "localizedPrompts": {
+        "en": "ZEISS Super Speed-inspired vintage cinema optics, expressive microcontrast and gently imperfect focus transitions",
+        "zh-CN": "蔡司 Super Speed 复古电影镜头观感，富表现力的微反差与略带瑕疵的对焦过渡"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 9,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.canon-k35",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "series",
+      "name": "Canon K-35",
+      "englishName": "Canon K-35",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Canon K-35-inspired vintage cinema lens look, gentle contrast, warm-leaning optical character and soft highlight transitions",
+      "localizedPrompts": {
+        "en": "Canon K-35-inspired vintage cinema lens look, gentle contrast, warm-leaning optical character and soft highlight transitions",
+        "zh-CN": "佳能 K-35 复古电影镜头观感，柔和反差、略暖光学表现与平滑高光过渡"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 10,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.panavision-c",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "series",
+      "name": "Panavision C Series",
+      "englishName": "Panavision C Series",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Panavision C Series-inspired classic anamorphic rendering, oval bokeh, expressive horizontal flare and organic optical character",
+      "localizedPrompts": {
+        "en": "Panavision C Series-inspired classic anamorphic rendering, oval bokeh, expressive horizontal flare and organic optical character",
+        "zh-CN": "Panavision C Series 经典变形宽银幕观感，椭圆散景、富表现力的水平眩光与自然光学质感"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 11,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.panavision-primo",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "series",
+      "name": "Panavision Primo",
+      "englishName": "Panavision Primo",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Panavision Primo-inspired spherical cinema optics, clear detail, controlled contrast and balanced rendering across the image",
+      "localizedPrompts": {
+        "en": "Panavision Primo-inspired spherical cinema optics, clear detail, controlled contrast and balanced rendering across the image",
+        "zh-CN": "Panavision Primo 球面电影镜头观感，清晰细节、受控反差与均衡全画面成像"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 12,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.leitz-summilux-c",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "series",
+      "name": "Leitz Summilux-C",
+      "englishName": "Leitz Summilux-C",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Leitz Summilux-C-inspired cinema optics, crisp focus-plane detail and smooth out-of-focus transitions",
+      "localizedPrompts": {
+        "en": "Leitz Summilux-C-inspired cinema optics, crisp focus-plane detail and smooth out-of-focus transitions",
+        "zh-CN": "Leitz Summilux-C 电影光学观感，清晰焦平面细节与平滑焦外过渡"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 13,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.angenieux-optimo",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "series",
+      "name": "Angénieux Optimo",
+      "englishName": "Angénieux Optimo",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Angénieux Optimo-inspired cinema zoom optics, balanced contrast, clean rendering and controlled optical character",
+      "localizedPrompts": {
+        "en": "Angénieux Optimo-inspired cinema zoom optics, balanced contrast, clean rendering and controlled optical character",
+        "zh-CN": "Angénieux Optimo 电影变焦镜头观感，均衡反差、干净成像与受控光学特征"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 14,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.helios-44",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "series",
+      "name": "Helios 44",
+      "englishName": "Helios 44",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Helios 44-inspired vintage optics, swirling peripheral bokeh when background point highlights are out of focus",
+      "localizedPrompts": {
+        "en": "Helios 44-inspired vintage optics, swirling peripheral bokeh when background point highlights are out of focus",
+        "zh-CN": "Helios 44 复古镜头观感，背景点状亮斑失焦时呈现旋涡状边缘散景"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 15,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.petzval",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "series",
+      "name": "Petzval 复古人像镜头",
+      "englishName": "Petzval Lens",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Petzval-inspired portrait optics, pronounced field curvature and swirling peripheral blur when the background is defocused",
+      "localizedPrompts": {
+        "en": "Petzval-inspired portrait optics, pronounced field curvature and swirling peripheral blur when the background is defocused",
+        "zh-CN": "Petzval 复古人像光学观感，明显场曲，背景失焦时呈现旋涡式边缘模糊"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 16,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.fisheye",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "special",
+      "name": "鱼眼镜头",
+      "englishName": "Fisheye Lens",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "fisheye lens projection, curved peripheral lines and exaggerated hemispherical field of view",
+      "localizedPrompts": {
+        "en": "fisheye lens projection, curved peripheral lines and exaggerated hemispherical field of view",
+        "zh-CN": "鱼眼镜头投影，边缘直线弯曲与夸张半球式视野"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 17,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.macro",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "special",
+      "name": "微距镜头",
+      "englishName": "Macro Lens",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "macro lens rendering, close-focusing capability and fine reproduction of tiny surface details",
+      "localizedPrompts": {
+        "en": "macro lens rendering, close-focusing capability and fine reproduction of tiny surface details",
+        "zh-CN": "微距镜头成像，近距离对焦能力和微小表面纹理的精细再现"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 18,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.tilt-shift",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "special",
+      "name": "移轴镜头",
+      "englishName": "Tilt-Shift Lens",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "tilt-shift lens rendering with controlled image geometry and a selectively oriented focus plane",
+      "localizedPrompts": {
+        "en": "tilt-shift lens rendering with controlled image geometry and a selectively oriented focus plane",
+        "zh-CN": "移轴镜头成像，受控画面几何与可选择倾斜的焦平面"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 19,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.shift-architecture",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "special",
+      "name": "建筑移轴校正镜头",
+      "englishName": "Perspective-Control Shift Lens",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "perspective-control shift lens rendering, corrected converging verticals and carefully aligned architectural geometry",
+      "localizedPrompts": {
+        "en": "perspective-control shift lens rendering, corrected converging verticals and carefully aligned architectural geometry",
+        "zh-CN": "建筑移轴校正成像，修正汇聚垂直线与严谨的建筑几何"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 20,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.soft-focus",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "special",
+      "name": "柔焦镜头",
+      "englishName": "Soft-Focus Lens",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "soft-focus lens character, diffuse highlight glow around a retained core of image detail",
+      "localizedPrompts": {
+        "en": "soft-focus lens character, diffuse highlight glow around a retained core of image detail",
+        "zh-CN": "柔焦镜头成像，保留核心细节并使高光周围呈现扩散柔光"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 21,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.split-diopter",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "special",
+      "name": "半片分光近摄镜",
+      "englishName": "Split Diopter",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "split-diopter optical effect, near and distant subjects sharply resolved at the same time with a subtle boundary between focus zones",
+      "localizedPrompts": {
+        "en": "split-diopter optical effect, near and distant subjects sharply resolved at the same time with a subtle boundary between focus zones",
+        "zh-CN": "半片分光近摄镜效果，同时呈现近处与远处清晰主体，焦区之间存在细微边界"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 22,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.probe",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "special",
+      "name": "探针微距镜头",
+      "englishName": "Probe Macro Lens",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "probe macro lens perspective, close passage through small spaces and detailed miniature-scale surfaces",
+      "localizedPrompts": {
+        "en": "probe macro lens perspective, close passage through small spaces and detailed miniature-scale surfaces",
+        "zh-CN": "探针微距镜头视野，近距离穿过狭小空间并清晰表现微小尺度表面"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 23,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "lens.pinhole",
+      "version": 1,
+      "categoryId": "lens",
+      "subcategoryId": "special",
+      "name": "针孔成像",
+      "englishName": "Pinhole Optics",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "pinhole-camera optical aesthetic, gentle overall softness and broad apparent focus",
+      "localizedPrompts": {
+        "en": "pinhole-camera optical aesthetic, gentle overall softness and broad apparent focus",
+        "zh-CN": "针孔相机光学观感，整体轻微柔化与较广的表观清晰范围"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 24,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "focal_length.8mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "8mm 极端超广角",
+      "englishName": "8mm Extreme Ultra-Wide",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "8mm full-frame-equivalent rectilinear extreme ultra-wide field of view, very expansive environmental coverage",
+      "localizedPrompts": {
+        "en": "8mm full-frame-equivalent rectilinear extreme ultra-wide field of view, very expansive environmental coverage",
+        "zh-CN": "全画幅等效 8mm 极端超广角直线投影视野，极为广阔的环境覆盖"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 1,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 8,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.12mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "12mm 极端超广角",
+      "englishName": "12mm Extreme Ultra-Wide",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "12mm full-frame-equivalent rectilinear ultra-wide field of view, expansive near-to-far spatial coverage",
+      "localizedPrompts": {
+        "en": "12mm full-frame-equivalent rectilinear ultra-wide field of view, expansive near-to-far spatial coverage",
+        "zh-CN": "全画幅等效 12mm 超广角直线投影视野，开阔的近远空间覆盖"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 2,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 12,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.16mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "16mm 超广角",
+      "englishName": "16mm Ultra-Wide",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "16mm full-frame-equivalent ultra-wide field of view, broad architectural and environmental coverage",
+      "localizedPrompts": {
+        "en": "16mm full-frame-equivalent ultra-wide field of view, broad architectural and environmental coverage",
+        "zh-CN": "全画幅等效 16mm 超广角视野，广阔建筑与环境覆盖"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 3,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 16,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.20mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "20mm 超广角",
+      "englishName": "20mm Ultra-Wide",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "20mm full-frame-equivalent wide field of view, strong environmental context",
+      "localizedPrompts": {
+        "en": "20mm full-frame-equivalent wide field of view, strong environmental context",
+        "zh-CN": "全画幅等效 20mm 广阔视野，充足环境信息"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 4,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 20,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.24mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "24mm 广角",
+      "englishName": "24mm Wide Angle",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "24mm full-frame-equivalent wide-angle field of view, generous surroundings within the composition",
+      "localizedPrompts": {
+        "en": "24mm full-frame-equivalent wide-angle field of view, generous surroundings within the composition",
+        "zh-CN": "全画幅等效 24mm 广角视野，画面容纳较多周围环境"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 5,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 24,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.28mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "28mm 广角",
+      "englishName": "28mm Wide Angle",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "28mm full-frame-equivalent moderately wide field of view, substantial surrounding context",
+      "localizedPrompts": {
+        "en": "28mm full-frame-equivalent moderately wide field of view, substantial surrounding context",
+        "zh-CN": "全画幅等效 28mm 中广角视野，保留充足的周边环境"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 6,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 28,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.35mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "35mm 经典广角",
+      "englishName": "35mm Moderate Wide",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "35mm full-frame-equivalent moderate wide-angle framing, a balanced relationship between subject and surroundings",
+      "localizedPrompts": {
+        "en": "35mm full-frame-equivalent moderate wide-angle framing, a balanced relationship between subject and surroundings",
+        "zh-CN": "全画幅等效 35mm 适度广角视野，主体与周围环境的关系均衡"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 7,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 35,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.40mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "40mm 近标准焦距",
+      "englishName": "40mm Near Normal",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "40mm full-frame-equivalent near-normal field of view, modest environmental coverage",
+      "localizedPrompts": {
+        "en": "40mm full-frame-equivalent near-normal field of view, modest environmental coverage",
+        "zh-CN": "全画幅等效 40mm 接近标准的视野，保留适度环境信息"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 8,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 40,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.50mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "50mm 标准焦距",
+      "englishName": "50mm Standard",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "50mm full-frame-equivalent normal field of view, balanced angular coverage",
+      "localizedPrompts": {
+        "en": "50mm full-frame-equivalent normal field of view, balanced angular coverage",
+        "zh-CN": "全画幅等效 50mm 标准视野，取景范围均衡"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 9,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 50,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.65mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "65mm 短中焦",
+      "englishName": "65mm Short Telephoto",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "65mm full-frame-equivalent slightly narrow field of view, selectively framed surroundings",
+      "localizedPrompts": {
+        "en": "65mm full-frame-equivalent slightly narrow field of view, selectively framed surroundings",
+        "zh-CN": "全画幅等效 65mm 略窄视野，有选择地纳入周围环境"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 10,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 65,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.85mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "85mm 人像中焦",
+      "englishName": "85mm Portrait Telephoto",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "85mm full-frame-equivalent short-telephoto field of view, concentrated subject framing with less surrounding space",
+      "localizedPrompts": {
+        "en": "85mm full-frame-equivalent short-telephoto field of view, concentrated subject framing with less surrounding space",
+        "zh-CN": "全画幅等效 85mm 短长焦视野，集中表现主体并减少周边空间"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 11,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 85,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.100mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "100mm 中长焦",
+      "englishName": "100mm Telephoto",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "100mm full-frame-equivalent telephoto field of view, selective coverage and concentrated detail",
+      "localizedPrompts": {
+        "en": "100mm full-frame-equivalent telephoto field of view, selective coverage and concentrated detail",
+        "zh-CN": "全画幅等效 100mm 中长焦视野，选择性取景与集中细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 12,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 100,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.135mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "135mm 长焦",
+      "englishName": "135mm Telephoto",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "135mm full-frame-equivalent telephoto field of view, tight angular coverage of the selected subject",
+      "localizedPrompts": {
+        "en": "135mm full-frame-equivalent telephoto field of view, tight angular coverage of the selected subject",
+        "zh-CN": "全画幅等效 135mm 长焦视野，对目标主体进行较窄范围取景"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 13,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 135,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.200mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "200mm 长焦",
+      "englishName": "200mm Long Telephoto",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "200mm full-frame-equivalent long-telephoto field of view, narrow angular coverage and magnified distant detail",
+      "localizedPrompts": {
+        "en": "200mm full-frame-equivalent long-telephoto field of view, narrow angular coverage and magnified distant detail",
+        "zh-CN": "全画幅等效 200mm 长焦视野，狭窄取景范围与远处细节放大"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 14,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 200,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "focal_length.400mm",
+      "version": 1,
+      "categoryId": "focal_length",
+      "subcategoryId": "focal",
+      "name": "400mm 超长焦",
+      "englishName": "400mm Super Telephoto",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "400mm full-frame-equivalent super-telephoto field of view, extremely selective distant-subject framing",
+      "localizedPrompts": {
+        "en": "400mm full-frame-equivalent super-telephoto field of view, extremely selective distant-subject framing",
+        "zh-CN": "全画幅等效 400mm 超长焦视野，极具选择性的远距离主体取景"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 15,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "equivalentFocalLengthMm": 400,
+        "referenceFormat": "full-frame-35mm"
+      }
+    },
+    {
+      "id": "aperture.f095",
+      "version": 1,
+      "categoryId": "aperture",
+      "subcategoryId": "aperture",
+      "name": "f/0.95 极浅景深",
+      "englishName": "f/0.95",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "f/0.95 wide-open aperture aesthetic, extremely thin focus zone and strongly defocused planes where separation permits",
+      "localizedPrompts": {
+        "en": "f/0.95 wide-open aperture aesthetic, extremely thin focus zone and strongly defocused planes where separation permits",
+        "zh-CN": "f/0.95 全开光圈观感，极薄清晰范围，在存在距离差时前后景强烈失焦"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 1,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "fNumber": 0.95
+      }
+    },
+    {
+      "id": "aperture.f12",
+      "version": 1,
+      "categoryId": "aperture",
+      "subcategoryId": "aperture",
+      "name": "f/1.2 极浅景深",
+      "englishName": "f/1.2",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "f/1.2 aperture aesthetic, very shallow depth of field and softly blurred out-of-focus layers",
+      "localizedPrompts": {
+        "en": "f/1.2 aperture aesthetic, very shallow depth of field and softly blurred out-of-focus layers",
+        "zh-CN": "f/1.2 光圈观感，极浅景深与柔和模糊的焦外层次"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 2,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "fNumber": 1.2
+      }
+    },
+    {
+      "id": "aperture.f14",
+      "version": 1,
+      "categoryId": "aperture",
+      "subcategoryId": "aperture",
+      "name": "f/1.4 浅景深",
+      "englishName": "f/1.4",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "f/1.4 aperture aesthetic, shallow depth of field with pronounced focus separation",
+      "localizedPrompts": {
+        "en": "f/1.4 aperture aesthetic, shallow depth of field with pronounced focus separation",
+        "zh-CN": "f/1.4 光圈观感，浅景深与鲜明焦内外分离"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 3,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "fNumber": 1.4
+      }
+    },
+    {
+      "id": "aperture.f18",
+      "version": 1,
+      "categoryId": "aperture",
+      "subcategoryId": "aperture",
+      "name": "f/1.8 浅景深",
+      "englishName": "f/1.8",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "f/1.8 aperture aesthetic, shallow focus with softly separated background detail",
+      "localizedPrompts": {
+        "en": "f/1.8 aperture aesthetic, shallow focus with softly separated background detail",
+        "zh-CN": "f/1.8 光圈观感，浅景深与柔和分离的背景细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 4,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "fNumber": 1.8
+      }
+    },
+    {
+      "id": "aperture.f2",
+      "version": 1,
+      "categoryId": "aperture",
+      "subcategoryId": "aperture",
+      "name": "f/2 浅景深",
+      "englishName": "f/2",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "f/2 aperture aesthetic, selective shallow focus and gradual out-of-focus transitions",
+      "localizedPrompts": {
+        "en": "f/2 aperture aesthetic, selective shallow focus and gradual out-of-focus transitions",
+        "zh-CN": "f/2 光圈观感，选择性浅景深与渐进焦外过渡"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 5,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "fNumber": 2.0
+      }
+    },
+    {
+      "id": "aperture.f28",
+      "version": 1,
+      "categoryId": "aperture",
+      "subcategoryId": "aperture",
+      "name": "f/2.8 适度浅景深",
+      "englishName": "f/2.8",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "f/2.8 aperture aesthetic, moderately shallow focus and readable subject detail",
+      "localizedPrompts": {
+        "en": "f/2.8 aperture aesthetic, moderately shallow focus and readable subject detail",
+        "zh-CN": "f/2.8 光圈观感，适度浅景深与清晰可读的主体细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 6,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "fNumber": 2.8
+      }
+    },
+    {
+      "id": "aperture.f4",
+      "version": 1,
+      "categoryId": "aperture",
+      "subcategoryId": "aperture",
+      "name": "f/4 中浅景深",
+      "englishName": "f/4",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "f/4 aperture aesthetic, moderate focus depth with softly reduced background detail",
+      "localizedPrompts": {
+        "en": "f/4 aperture aesthetic, moderate focus depth with softly reduced background detail",
+        "zh-CN": "f/4 光圈观感，适中清晰深度与略微柔化的背景细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 7,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "fNumber": 4.0
+      }
+    },
+    {
+      "id": "aperture.f56",
+      "version": 1,
+      "categoryId": "aperture",
+      "subcategoryId": "aperture",
+      "name": "f/5.6 中等景深",
+      "englishName": "f/5.6",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "f/5.6 aperture aesthetic, moderate depth of field and more readable contextual layers",
+      "localizedPrompts": {
+        "en": "f/5.6 aperture aesthetic, moderate depth of field and more readable contextual layers",
+        "zh-CN": "f/5.6 光圈观感，中等景深与更多可读环境层次"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 8,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "fNumber": 5.6
+      }
+    },
+    {
+      "id": "aperture.f8",
+      "version": 1,
+      "categoryId": "aperture",
+      "subcategoryId": "aperture",
+      "name": "f/8 较深景深",
+      "englishName": "f/8",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "f/8 aperture aesthetic, relatively deep focus with multiple spatial layers retaining detail",
+      "localizedPrompts": {
+        "en": "f/8 aperture aesthetic, relatively deep focus with multiple spatial layers retaining detail",
+        "zh-CN": "f/8 光圈观感，较深景深，多重空间层次保留细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 9,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "fNumber": 8.0
+      }
+    },
+    {
+      "id": "aperture.f11",
+      "version": 1,
+      "categoryId": "aperture",
+      "subcategoryId": "aperture",
+      "name": "f/11 深景深",
+      "englishName": "f/11",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "f/11 aperture aesthetic, extended depth of field and clear near-to-far spatial detail where practical",
+      "localizedPrompts": {
+        "en": "f/11 aperture aesthetic, extended depth of field and clear near-to-far spatial detail where practical",
+        "zh-CN": "f/11 光圈观感，延展景深并尽量清晰表现近远空间细节"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 10,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "fNumber": 11.0
+      }
+    },
+    {
+      "id": "aperture.f16",
+      "version": 1,
+      "categoryId": "aperture",
+      "subcategoryId": "aperture",
+      "name": "f/16 深景深",
+      "englishName": "f/16",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "f/16 stopped-down aperture aesthetic, broad apparent focus depth across the scene",
+      "localizedPrompts": {
+        "en": "f/16 stopped-down aperture aesthetic, broad apparent focus depth across the scene",
+        "zh-CN": "f/16 收小光圈观感，画面具有较广的表观清晰深度"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 11,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "fNumber": 16.0
+      }
+    },
+    {
+      "id": "aperture.f22",
+      "version": 1,
+      "categoryId": "aperture",
+      "subcategoryId": "aperture",
+      "name": "f/22 极深景深",
+      "englishName": "f/22",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "f/22 small-aperture aesthetic, extensive apparent depth of field with possible mild diffraction softness",
+      "localizedPrompts": {
+        "en": "f/22 small-aperture aesthetic, extensive apparent depth of field with possible mild diffraction softness",
+        "zh-CN": "f/22 小光圈观感，较大表观清晰深度并可能存在轻微衍射柔化"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 12,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "fNumber": 22.0
+      }
+    },
+    {
+      "id": "angle.eye-level",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "平视",
+      "englishName": "Eye-Level Angle",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "eye-level camera angle, the lens aligned with the subject's eye line or natural viewing height",
+      "localizedPrompts": {
+        "en": "eye-level camera angle, the lens aligned with the subject's eye line or natural viewing height",
+        "zh-CN": "平视拍摄，相机与主体视线或自然观察高度大致齐平"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 1,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.shoulder-level",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "肩部高度",
+      "englishName": "Shoulder-Level Angle",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "shoulder-height camera position, a near-human viewpoint slightly below eye level",
+      "localizedPrompts": {
+        "en": "shoulder-height camera position, a near-human viewpoint slightly below eye level",
+        "zh-CN": "肩部高度机位，略低于眼睛的自然人类视点"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 2,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.chest-level",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "胸部高度",
+      "englishName": "Chest-Level Angle",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "chest-height camera position with a predominantly level viewing direction",
+      "localizedPrompts": {
+        "en": "chest-height camera position with a predominantly level viewing direction",
+        "zh-CN": "胸部高度机位，镜头主要保持水平观察方向"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 3,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.waist-level",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "腰部高度",
+      "englishName": "Waist-Level Angle",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "waist-height camera position with a level viewing direction",
+      "localizedPrompts": {
+        "en": "waist-height camera position with a level viewing direction",
+        "zh-CN": "腰部高度机位，镜头保持水平观察方向"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 4,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.knee-level",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "膝部高度",
+      "englishName": "Knee-Level Angle",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "knee-height camera position, viewing the scene from a low but mostly level viewpoint",
+      "localizedPrompts": {
+        "en": "knee-height camera position, viewing the scene from a low but mostly level viewpoint",
+        "zh-CN": "膝部高度机位，从较低但大致水平的视点观察场景"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 5,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.ground-level",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "贴地机位",
+      "englishName": "Ground-Level Angle",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera positioned just above the ground, near-level sightline across the foreground surface",
+      "localizedPrompts": {
+        "en": "camera positioned just above the ground, near-level sightline across the foreground surface",
+        "zh-CN": "相机贴近地面，以近水平视线沿前景表面观察"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 6,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.low-angle",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "低角度仰拍",
+      "englishName": "Low Angle",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera placed below the subject and angled upward toward it",
+      "localizedPrompts": {
+        "en": "camera placed below the subject and angled upward toward it",
+        "zh-CN": "相机位于主体下方，镜头向上仰拍主体"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 7,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.extreme-low",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "极低角度仰拍",
+      "englishName": "Extreme Low Angle",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera positioned very low with a steep upward angle toward the subject",
+      "localizedPrompts": {
+        "en": "camera positioned very low with a steep upward angle toward the subject",
+        "zh-CN": "相机处于极低位置，以陡峭向上角度仰拍主体"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 8,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.high-angle",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "高角度俯拍",
+      "englishName": "High Angle",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera elevated above the subject and angled downward toward it",
+      "localizedPrompts": {
+        "en": "camera elevated above the subject and angled downward toward it",
+        "zh-CN": "相机位于主体上方，以向下角度俯拍主体"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 9,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.oblique-overhead",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "斜上方俯视",
+      "englishName": "Oblique Overhead",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera positioned well above the subject, looking down at a steep oblique angle while retaining visible vertical surfaces",
+      "localizedPrompts": {
+        "en": "camera positioned well above the subject, looking down at a steep oblique angle while retaining visible vertical surfaces",
+        "zh-CN": "相机位于主体较高上方，以陡峭斜角俯视，仍保留可见垂直面"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 10,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.top-down",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "垂直俯拍 / 顶视",
+      "englishName": "Top-Down / Overhead",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "direct overhead camera angle, lens aimed vertically downward with a plan-like view of the scene",
+      "localizedPrompts": {
+        "en": "direct overhead camera angle, lens aimed vertically downward with a plan-like view of the scene",
+        "zh-CN": "正上方机位，镜头垂直向下，形成类似平面图的场景视野"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 11,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.worm-eye",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "虫眼视角",
+      "englishName": "Worm's-Eye View",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "worm's-eye camera perspective from near the ground, looking almost vertically upward",
+      "localizedPrompts": {
+        "en": "worm's-eye camera perspective from near the ground, looking almost vertically upward",
+        "zh-CN": "接近地面的虫眼视角，镜头近乎垂直向上观察"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 12,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.bird-eye",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "鸟瞰视角",
+      "englishName": "Bird's-Eye View",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "high elevated bird's-eye viewpoint, looking down across the scene from above",
+      "localizedPrompts": {
+        "en": "high elevated bird's-eye viewpoint, looking down across the scene from above",
+        "zh-CN": "高空鸟瞰视点，从上方俯视整个场景"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 13,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.aerial-oblique",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "height",
+      "name": "高空斜视",
+      "englishName": "Oblique Aerial View",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "high-altitude camera viewpoint looking diagonally downward across the landscape",
+      "localizedPrompts": {
+        "en": "high-altitude camera viewpoint looking diagonally downward across the landscape",
+        "zh-CN": "高空机位，以斜向下的视线观察广阔场景"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 14,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.front",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "azimuth",
+      "name": "正面视角",
+      "englishName": "Front View",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "front-facing camera viewpoint, looking directly toward the subject's front",
+      "localizedPrompts": {
+        "en": "front-facing camera viewpoint, looking directly toward the subject's front",
+        "zh-CN": "正面机位，镜头直接面向主体正面"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 15,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.front-left-45",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "azimuth",
+      "name": "左前 45°",
+      "englishName": "Front-Left Three-Quarter",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera positioned approximately 45 degrees toward the subject's own left from its front, revealing front and left surfaces",
+      "localizedPrompts": {
+        "en": "camera positioned approximately 45 degrees toward the subject's own left from its front, revealing front and left surfaces",
+        "zh-CN": "相机位于主体自身左前方约 45 度，同时呈现正面与左侧面"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 16,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.front-right-45",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "azimuth",
+      "name": "右前 45°",
+      "englishName": "Front-Right Three-Quarter",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera positioned approximately 45 degrees toward the subject's own right from its front, revealing front and right surfaces",
+      "localizedPrompts": {
+        "en": "camera positioned approximately 45 degrees toward the subject's own right from its front, revealing front and right surfaces",
+        "zh-CN": "相机位于主体自身右前方约 45 度，同时呈现正面与右侧面"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 17,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.left-profile",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "azimuth",
+      "name": "左侧 90°",
+      "englishName": "Left Profile",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera positioned on the subject's own left side, showing a true left-side profile",
+      "localizedPrompts": {
+        "en": "camera positioned on the subject's own left side, showing a true left-side profile",
+        "zh-CN": "相机位于主体自身左侧，呈现标准左侧面"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 18,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.right-profile",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "azimuth",
+      "name": "右侧 90°",
+      "englishName": "Right Profile",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera positioned on the subject's own right side, showing a true right-side profile",
+      "localizedPrompts": {
+        "en": "camera positioned on the subject's own right side, showing a true right-side profile",
+        "zh-CN": "相机位于主体自身右侧，呈现标准右侧面"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 19,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.rear-left-45",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "azimuth",
+      "name": "左后 45°",
+      "englishName": "Rear-Left Three-Quarter",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera positioned obliquely behind the subject on its own left, revealing rear and left surfaces",
+      "localizedPrompts": {
+        "en": "camera positioned obliquely behind the subject on its own left, revealing rear and left surfaces",
+        "zh-CN": "相机位于主体自身左后方，呈现背面与左侧面"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 20,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.rear-right-45",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "azimuth",
+      "name": "右后 45°",
+      "englishName": "Rear-Right Three-Quarter",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera positioned obliquely behind the subject on its own right, revealing rear and right surfaces",
+      "localizedPrompts": {
+        "en": "camera positioned obliquely behind the subject on its own right, revealing rear and right surfaces",
+        "zh-CN": "相机位于主体自身右后方，呈现背面与右侧面"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 21,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.rear",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "azimuth",
+      "name": "背面视角",
+      "englishName": "Rear View",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "rear-facing viewpoint from directly behind the subject, showing its back",
+      "localizedPrompts": {
+        "en": "rear-facing viewpoint from directly behind the subject, showing its back",
+        "zh-CN": "主体正后方机位，呈现主体背面"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 22,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.straight-roll",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "roll",
+      "name": "水平构图",
+      "englishName": "Level Horizon",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "level camera roll, with horizontal reference lines kept visually upright and stable",
+      "localizedPrompts": {
+        "en": "level camera roll, with horizontal reference lines kept visually upright and stable",
+        "zh-CN": "相机横滚保持水平，画面参考水平线稳定端正"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 23,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.dutch-left",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "roll",
+      "name": "荷兰角 · 左倾",
+      "englishName": "Dutch Angle Left",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Dutch angle with the image horizon slanting downward toward the left side of the frame",
+      "localizedPrompts": {
+        "en": "Dutch angle with the image horizon slanting downward toward the left side of the frame",
+        "zh-CN": "荷兰角倾斜构图，地平线向画面左侧下倾"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 24,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.dutch-right",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "roll",
+      "name": "荷兰角 · 右倾",
+      "englishName": "Dutch Angle Right",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "Dutch angle with the image horizon slanting downward toward the right side of the frame",
+      "localizedPrompts": {
+        "en": "Dutch angle with the image horizon slanting downward toward the right side of the frame",
+        "zh-CN": "荷兰角倾斜构图，地平线向画面右侧下倾"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 25,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.pov",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "viewpoint",
+      "name": "第一人称视角",
+      "englishName": "First-Person POV",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "first-person viewpoint from the character's own eyes, looking outward into the scene",
+      "localizedPrompts": {
+        "en": "first-person viewpoint from the character's own eyes, looking outward into the scene",
+        "zh-CN": "从角色自身眼睛出发的第一人称视点，向外观察场景"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 26,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.ots",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "viewpoint",
+      "name": "过肩视角",
+      "englishName": "Over-the-Shoulder",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "over-the-shoulder viewpoint, looking past a near foreground shoulder toward the intended subject",
+      "localizedPrompts": {
+        "en": "over-the-shoulder viewpoint, looking past a near foreground shoulder toward the intended subject",
+        "zh-CN": "过肩视角，越过近处前景肩部观察目标主体"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 27,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.object-pov",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "viewpoint",
+      "name": "物体主观视角",
+      "englishName": "Object POV",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera viewpoint attached to the designated object, looking outward from its spatial position",
+      "localizedPrompts": {
+        "en": "camera viewpoint attached to the designated object, looking outward from its spatial position",
+        "zh-CN": "相机视点附着于指定物体，从物体所在空间位置向外观察"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 28,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "angle.reflection",
+      "version": 1,
+      "categoryId": "angle",
+      "subcategoryId": "viewpoint",
+      "name": "反射视角",
+      "englishName": "Reflected Viewpoint",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "prompt": "camera observes the subject through a clearly readable reflected image in a reflective surface",
+      "localizedPrompts": {
+        "en": "camera observes the subject through a clearly readable reflected image in a reflective surface",
+        "zh-CN": "相机通过反射表面中清晰可读的倒影观察主体"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 29,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.static",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "fixed",
+      "name": "固定镜头",
+      "englishName": "Locked-Off Static",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Keep the camera completely stationary throughout the shot. Maintain its position, viewing direction and framing while the scene may move naturally.",
+      "localizedPrompts": {
+        "en": "Keep the camera completely stationary throughout the shot. Maintain its position, viewing direction and framing while the scene may move naturally.",
+        "zh-CN": "全程保持相机完全静止，机位、观察方向和取景范围不变，场景中的主体可以自然运动。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 1,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.pan-left",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "rotation",
+      "name": "向左摇镜",
+      "englishName": "Pan Left",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Rotate the camera smoothly toward screen left from a stationary position. Maintain camera height and focal length, revealing new space on the left.",
+      "localizedPrompts": {
+        "en": "Rotate the camera smoothly toward screen left from a stationary position. Maintain camera height and focal length, revealing new space on the left.",
+        "zh-CN": "相机在固定位置平稳向画面左侧水平转动，保持高度和焦距不变，逐步揭示左侧新空间。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 2,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.pan-right",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "rotation",
+      "name": "向右摇镜",
+      "englishName": "Pan Right",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Rotate the camera smoothly toward screen right from a stationary position. Maintain camera height and focal length, revealing new space on the right.",
+      "localizedPrompts": {
+        "en": "Rotate the camera smoothly toward screen right from a stationary position. Maintain camera height and focal length, revealing new space on the right.",
+        "zh-CN": "相机在固定位置平稳向画面右侧水平转动，保持高度和焦距不变，逐步揭示右侧新空间。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 3,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.tilt-up",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "rotation",
+      "name": "向上摇镜",
+      "englishName": "Tilt Up",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Pivot the camera upward from a stationary position, gradually revealing higher parts of the scene. Do not raise the camera body.",
+      "localizedPrompts": {
+        "en": "Pivot the camera upward from a stationary position, gradually revealing higher parts of the scene. Do not raise the camera body.",
+        "zh-CN": "相机在固定位置向上转动镜头，逐渐揭示场景上方，不抬升相机机身。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 4,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.tilt-down",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "rotation",
+      "name": "向下摇镜",
+      "englishName": "Tilt Down",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Pivot the camera downward from a stationary position, gradually revealing lower parts of the scene. Do not lower the camera body.",
+      "localizedPrompts": {
+        "en": "Pivot the camera downward from a stationary position, gradually revealing lower parts of the scene. Do not lower the camera body.",
+        "zh-CN": "相机在固定位置向下转动镜头，逐渐揭示场景下方，不降低相机机身。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 5,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.whip-pan-left",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "rotation",
+      "name": "向左甩镜",
+      "englishName": "Whip Pan Left",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Make a rapid horizontal camera pivot toward the left, creating brief directional motion blur before settling on the new view.",
+      "localizedPrompts": {
+        "en": "Make a rapid horizontal camera pivot toward the left, creating brief directional motion blur before settling on the new view.",
+        "zh-CN": "相机快速向左水平甩转，短暂产生水平方向运动模糊，随后稳定在新视野。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 6,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.whip-pan-right",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "rotation",
+      "name": "向右甩镜",
+      "englishName": "Whip Pan Right",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Make a rapid horizontal camera pivot toward the right, creating brief directional motion blur before settling on the new view.",
+      "localizedPrompts": {
+        "en": "Make a rapid horizontal camera pivot toward the right, creating brief directional motion blur before settling on the new view.",
+        "zh-CN": "相机快速向右水平甩转，短暂产生水平方向运动模糊，随后稳定在新视野。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 7,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.roll-clockwise",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "rotation",
+      "name": "顺时针旋转画面",
+      "englishName": "Clockwise Camera Roll",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Rotate the image smoothly clockwise around the optical axis while holding camera position and aim; let the horizon visibly rotate within the frame.",
+      "localizedPrompts": {
+        "en": "Rotate the image smoothly clockwise around the optical axis while holding camera position and aim; let the horizon visibly rotate within the frame.",
+        "zh-CN": "相机位置和指向保持不变，使画面绕光轴平滑顺时针旋转，地平线在画面内明显转动。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 8,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.roll-counterclockwise",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "rotation",
+      "name": "逆时针旋转画面",
+      "englishName": "Counterclockwise Camera Roll",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Rotate the image smoothly counterclockwise around the optical axis while holding camera position and aim; let the horizon visibly rotate within the frame.",
+      "localizedPrompts": {
+        "en": "Rotate the image smoothly counterclockwise around the optical axis while holding camera position and aim; let the horizon visibly rotate within the frame.",
+        "zh-CN": "相机位置和指向保持不变，使画面绕光轴平滑逆时针旋转，地平线在画面内明显转动。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 9,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.dolly-in",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "translation",
+      "name": "缓慢推进",
+      "englishName": "Slow Dolly In",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Move the camera physically forward along a smooth straight path toward the subject. Keep focal length constant; foreground and background shift with visible parallax as the framing tightens.",
+      "localizedPrompts": {
+        "en": "Move the camera physically forward along a smooth straight path toward the subject. Keep focal length constant; foreground and background shift with visible parallax as the framing tightens.",
+        "zh-CN": "相机沿平滑直线路径缓慢向主体实际推进，焦距保持不变，前后景产生可见视差，取景逐渐收紧。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 10,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.dolly-out",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "translation",
+      "name": "缓慢后拉",
+      "englishName": "Slow Dolly Out",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Move the camera physically backward away from the subject at a steady pace. Keep focal length constant and progressively reveal more of the surroundings through parallax.",
+      "localizedPrompts": {
+        "en": "Move the camera physically backward away from the subject at a steady pace. Keep focal length constant and progressively reveal more of the surroundings through parallax.",
+        "zh-CN": "相机以稳定速度实际向后远离主体，焦距保持不变，通过视差逐步揭示更多周围环境。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 11,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.fast-dolly-in",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "translation",
+      "name": "快速推进",
+      "englishName": "Fast Dolly In",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Drive the camera rapidly forward toward the subject along a direct physical path, maintaining focal length and settling into a tighter view.",
+      "localizedPrompts": {
+        "en": "Drive the camera rapidly forward toward the subject along a direct physical path, maintaining focal length and settling into a tighter view.",
+        "zh-CN": "相机沿直接物理路径迅速向主体推进，保持焦距不变，最后稳定于更紧的取景。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 12,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.fast-dolly-out",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "translation",
+      "name": "快速后拉",
+      "englishName": "Fast Dolly Out",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Pull the camera rapidly backward from the subject along a direct physical path, maintaining focal length and opening into a wider view.",
+      "localizedPrompts": {
+        "en": "Pull the camera rapidly backward from the subject along a direct physical path, maintaining focal length and opening into a wider view.",
+        "zh-CN": "相机沿直接物理路径迅速远离主体，保持焦距不变，最后扩大至更宽的视野。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 13,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.truck-left",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "translation",
+      "name": "向左平移",
+      "englishName": "Truck Left",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Translate the entire camera sideways to the left on a straight level path. Keep lens direction unchanged and show foreground objects crossing the background at different rates.",
+      "localizedPrompts": {
+        "en": "Translate the entire camera sideways to the left on a straight level path. Keep lens direction unchanged and show foreground objects crossing the background at different rates.",
+        "zh-CN": "整台相机沿水平直线路径向左平移，镜头指向保持不变，前景与背景以不同速度相对移动。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 14,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.truck-right",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "translation",
+      "name": "向右平移",
+      "englishName": "Truck Right",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Translate the entire camera sideways to the right on a straight level path. Keep lens direction unchanged and show foreground objects crossing the background at different rates.",
+      "localizedPrompts": {
+        "en": "Translate the entire camera sideways to the right on a straight level path. Keep lens direction unchanged and show foreground objects crossing the background at different rates.",
+        "zh-CN": "整台相机沿水平直线路径向右平移，镜头指向保持不变，前景与背景以不同速度相对移动。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 15,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.pedestal-up",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "translation",
+      "name": "垂直升镜",
+      "englishName": "Pedestal Up",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Raise the entire camera straight upward at a controlled pace, keeping the lens orientation level and unchanged.",
+      "localizedPrompts": {
+        "en": "Raise the entire camera straight upward at a controlled pace, keeping the lens orientation level and unchanged.",
+        "zh-CN": "整台相机以受控速度沿垂直方向上升，镜头朝向保持水平且不变。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 16,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.pedestal-down",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "translation",
+      "name": "垂直降镜",
+      "englishName": "Pedestal Down",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Lower the entire camera straight downward at a controlled pace, keeping the lens orientation level and unchanged.",
+      "localizedPrompts": {
+        "en": "Lower the entire camera straight downward at a controlled pace, keeping the lens orientation level and unchanged.",
+        "zh-CN": "整台相机以受控速度沿垂直方向下降，镜头朝向保持水平且不变。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 17,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.slider-reveal",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "translation",
+      "name": "横移揭示",
+      "englishName": "Slider Reveal",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Slide the camera sideways past a nearby foreground obstruction so the hidden subject gradually comes into view, using natural foreground parallax.",
+      "localizedPrompts": {
+        "en": "Slide the camera sideways past a nearby foreground obstruction so the hidden subject gradually comes into view, using natural foreground parallax.",
+        "zh-CN": "相机从近处前景遮挡物旁侧向滑过，通过自然前景视差逐渐揭示被遮挡主体。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 18,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.arc-left",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "orbit",
+      "name": "向左弧形环绕",
+      "englishName": "Arc Left",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Move the camera along a short curved path toward the left around the subject, keeping a similar distance and continuously aiming at it.",
+      "localizedPrompts": {
+        "en": "Move the camera along a short curved path toward the left around the subject, keeping a similar distance and continuously aiming at it.",
+        "zh-CN": "相机沿主体左侧的短弧形路线移动，保持近似距离并持续对准主体。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 19,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.arc-right",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "orbit",
+      "name": "向右弧形环绕",
+      "englishName": "Arc Right",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Move the camera along a short curved path toward the right around the subject, keeping a similar distance and continuously aiming at it.",
+      "localizedPrompts": {
+        "en": "Move the camera along a short curved path toward the right around the subject, keeping a similar distance and continuously aiming at it.",
+        "zh-CN": "相机沿主体右侧的短弧形路线移动，保持近似距离并持续对准主体。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 20,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.orbit-180-cw",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "orbit",
+      "name": "顺时针 180° 环绕",
+      "englishName": "180° Clockwise Orbit",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Travel halfway around the subject clockwise as seen from above, at a nearly constant radius and height, with the camera aimed toward the subject.",
+      "localizedPrompts": {
+        "en": "Travel halfway around the subject clockwise as seen from above, at a nearly constant radius and height, with the camera aimed toward the subject.",
+        "zh-CN": "以俯视路线为准顺时针环绕主体半周，保持近似固定半径和高度，镜头始终朝向主体。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 21,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.orbit-180-ccw",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "orbit",
+      "name": "逆时针 180° 环绕",
+      "englishName": "180° Counterclockwise Orbit",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Travel halfway around the subject counterclockwise as seen from above, at a nearly constant radius and height, with the camera aimed toward the subject.",
+      "localizedPrompts": {
+        "en": "Travel halfway around the subject counterclockwise as seen from above, at a nearly constant radius and height, with the camera aimed toward the subject.",
+        "zh-CN": "以俯视路线为准逆时针环绕主体半周，保持近似固定半径和高度，镜头始终朝向主体。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 22,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.orbit-360-cw",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "orbit",
+      "name": "顺时针 360° 环绕",
+      "englishName": "360° Clockwise Orbit",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Complete one clockwise circle around the subject as seen from above, maintaining a similar distance and height, returning to the starting viewing angle.",
+      "localizedPrompts": {
+        "en": "Complete one clockwise circle around the subject as seen from above, maintaining a similar distance and height, returning to the starting viewing angle.",
+        "zh-CN": "以俯视路线为准顺时针完整环绕主体一周，保持近似距离和高度，最终回到原始观察角度。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 23,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.orbit-360-ccw",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "orbit",
+      "name": "逆时针 360° 环绕",
+      "englishName": "360° Counterclockwise Orbit",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Complete one counterclockwise circle around the subject as seen from above, maintaining a similar distance and height, returning to the starting viewing angle.",
+      "localizedPrompts": {
+        "en": "Complete one counterclockwise circle around the subject as seen from above, maintaining a similar distance and height, returning to the starting viewing angle.",
+        "zh-CN": "以俯视路线为准逆时针完整环绕主体一周，保持近似距离和高度，最终回到原始观察角度。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 24,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.follow-behind",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "tracking",
+      "name": "背后跟拍",
+      "englishName": "Follow From Behind",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Travel behind the moving subject at a matching pace, maintaining a consistent distance while keeping its back and route ahead readable.",
+      "localizedPrompts": {
+        "en": "Travel behind the moving subject at a matching pace, maintaining a consistent distance while keeping its back and route ahead readable.",
+        "zh-CN": "相机位于运动主体后方并以相近速度跟随，保持稳定距离，使主体背面和行进路线清晰可见。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 25,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.front-tracking",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "tracking",
+      "name": "正面倒退跟拍",
+      "englishName": "Front-Facing Tracking",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Move backward in front of the approaching subject at its pace, keeping its front-facing framing stable and letting the environment flow behind it.",
+      "localizedPrompts": {
+        "en": "Move backward in front of the approaching subject at its pace, keeping its front-facing framing stable and letting the environment flow behind it.",
+        "zh-CN": "相机位于前进主体前方并同步倒退，保持稳定正面取景，让环境从主体身后掠过。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 26,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.side-tracking",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "tracking",
+      "name": "侧向跟拍",
+      "englishName": "Side Tracking",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Travel parallel beside the moving subject at approximately the same speed and distance, maintaining its side-facing view as the scenery passes.",
+      "localizedPrompts": {
+        "en": "Travel parallel beside the moving subject at approximately the same speed and distance, maintaining its side-facing view as the scenery passes.",
+        "zh-CN": "相机在运动主体侧方平行移动，保持近似相同速度和距离，在环境掠过时维持侧面视角。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 27,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.chase",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "tracking",
+      "name": "快速追逐跟拍",
+      "englishName": "Chase Shot",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Pursue the moving subject dynamically from behind, adapting to its route while keeping it continuously readable in the frame.",
+      "localizedPrompts": {
+        "en": "Pursue the moving subject dynamically from behind, adapting to its route while keeping it continuously readable in the frame.",
+        "zh-CN": "相机从后方动态追逐运动主体，根据主体路线调整，同时保持主体在画面中清晰可辨。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 28,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.handheld",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "operator",
+      "name": "手持运镜",
+      "englishName": "Handheld Camera",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Use natural handheld camera behavior with subtle body sway and small responsive framing corrections, without exaggerated shaking.",
+      "localizedPrompts": {
+        "en": "Use natural handheld camera behavior with subtle body sway and small responsive framing corrections, without exaggerated shaking.",
+        "zh-CN": "采用自然手持摄影运动，带有轻微身体晃动和小幅取景修正，不出现夸张抖动。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 29,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.steadicam",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "operator",
+      "name": "稳定器平滑移动",
+      "englishName": "Steadicam Glide",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Move with a smooth body-height stabilized glide through the scene, minimizing abrupt shake and preserving continuous spatial movement.",
+      "localizedPrompts": {
+        "en": "Move with a smooth body-height stabilized glide through the scene, minimizing abrupt shake and preserving continuous spatial movement.",
+        "zh-CN": "相机以人体高度进行稳定器式平滑移动，减少突发抖动并保持连贯空间运动。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 30,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.body-mounted",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "operator",
+      "name": "身体绑定运镜",
+      "englishName": "Body-Mounted Camera",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Keep the camera rigidly attached relative to the moving subject's torso, so the subject remains fixed in composition while the surrounding world moves.",
+      "localizedPrompts": {
+        "en": "Keep the camera rigidly attached relative to the moving subject's torso, so the subject remains fixed in composition while the surrounding world moves.",
+        "zh-CN": "相机相对运动主体躯干保持刚性绑定，使主体在构图中保持固定，而周围世界随运动变化。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 31,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.zoom-in",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "optical",
+      "name": "缓慢变焦拉近",
+      "englishName": "Slow Optical Zoom In",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Keep the camera body stationary while gradually narrowing the field of view through optical zoom. The subject grows in frame without physical camera parallax.",
+      "localizedPrompts": {
+        "en": "Keep the camera body stationary while gradually narrowing the field of view through optical zoom. The subject grows in frame without physical camera parallax.",
+        "zh-CN": "相机机身保持静止，通过光学变焦逐渐收窄视野，主体在画面中放大，不产生物理位移视差。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 32,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "focalLengthBehavior": "variable"
+      }
+    },
+    {
+      "id": "motion.zoom-out",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "optical",
+      "name": "缓慢变焦拉远",
+      "englishName": "Slow Optical Zoom Out",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Keep the camera body stationary while gradually widening the field of view through optical zoom. The subject becomes smaller as more context appears.",
+      "localizedPrompts": {
+        "en": "Keep the camera body stationary while gradually widening the field of view through optical zoom. The subject becomes smaller as more context appears.",
+        "zh-CN": "相机机身保持静止，通过光学变焦逐渐扩大视野，主体缩小并呈现更多环境。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 33,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "focalLengthBehavior": "variable"
+      }
+    },
+    {
+      "id": "motion.crash-zoom-in",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "optical",
+      "name": "急速变焦拉近",
+      "englishName": "Crash Zoom In",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Perform a sudden rapid optical zoom toward the subject from a fixed camera position, then hold the resulting tight framing.",
+      "localizedPrompts": {
+        "en": "Perform a sudden rapid optical zoom toward the subject from a fixed camera position, then hold the resulting tight framing.",
+        "zh-CN": "从固定机位突然快速光学变焦拉近主体，随后保持收紧后的取景。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 34,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "focalLengthBehavior": "variable"
+      }
+    },
+    {
+      "id": "motion.crash-zoom-out",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "optical",
+      "name": "急速变焦拉远",
+      "englishName": "Crash Zoom Out",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Perform a sudden rapid optical zoom to a much wider field of view from a fixed camera position, then hold the wider framing.",
+      "localizedPrompts": {
+        "en": "Perform a sudden rapid optical zoom to a much wider field of view from a fixed camera position, then hold the wider framing.",
+        "zh-CN": "从固定机位突然快速光学变焦至更宽视野，随后保持扩大的取景。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 35,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "focalLengthBehavior": "variable"
+      }
+    },
+    {
+      "id": "motion.rack-focus-near-far",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "optical",
+      "name": "拉焦：近景至远景",
+      "englishName": "Rack Focus Near to Far",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Hold the camera framing steady while smoothly shifting the focus plane from a near subject to a distant subject, with no physical camera move.",
+      "localizedPrompts": {
+        "en": "Hold the camera framing steady while smoothly shifting the focus plane from a near subject to a distant subject, with no physical camera move.",
+        "zh-CN": "保持相机取景稳定，将焦平面从近处主体平滑转移至远处主体，不移动相机。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 36,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.rack-focus-far-near",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "optical",
+      "name": "拉焦：远景至近景",
+      "englishName": "Rack Focus Far to Near",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Hold the camera framing steady while smoothly shifting the focus plane from a distant subject to a near subject, with no physical camera move.",
+      "localizedPrompts": {
+        "en": "Hold the camera framing steady while smoothly shifting the focus plane from a distant subject to a near subject, with no physical camera move.",
+        "zh-CN": "保持相机取景稳定，将焦平面从远处主体平滑转移至近处主体，不移动相机。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 37,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.dolly-zoom-in",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "compound",
+      "name": "希区柯克变焦 · 推进",
+      "englishName": "Dolly In / Zoom Out",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Move the camera physically toward the subject while simultaneously widening the optical field of view to keep the subject nearly the same size. Let background perspective stretch as the camera approaches.",
+      "localizedPrompts": {
+        "en": "Move the camera physically toward the subject while simultaneously widening the optical field of view to keep the subject nearly the same size. Let background perspective stretch as the camera approaches.",
+        "zh-CN": "相机实际向主体推进，同时光学变焦扩大视野，使主体在画面中大小近似不变，背景透视随相机接近而拉伸。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 38,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "focalLengthBehavior": "variable"
+      }
+    },
+    {
+      "id": "motion.dolly-zoom-out",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "compound",
+      "name": "希区柯克变焦 · 后拉",
+      "englishName": "Dolly Out / Zoom In",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Move the camera physically away from the subject while simultaneously narrowing the optical field of view to keep the subject nearly the same size. Let background perspective compress as the camera retreats.",
+      "localizedPrompts": {
+        "en": "Move the camera physically away from the subject while simultaneously narrowing the optical field of view to keep the subject nearly the same size. Let background perspective compress as the camera retreats.",
+        "zh-CN": "相机实际向后远离主体，同时光学变焦收窄视野，使主体在画面中大小近似不变，背景透视随相机后退而压缩。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 39,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      },
+      "parameters": {
+        "focalLengthBehavior": "variable"
+      }
+    },
+    {
+      "id": "motion.crane-up",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "aerial",
+      "name": "摇臂上升",
+      "englishName": "Crane Up",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Sweep the camera upward on a smooth rising crane arc, gradually opening the view while keeping the intended subject or location readable.",
+      "localizedPrompts": {
+        "en": "Sweep the camera upward on a smooth rising crane arc, gradually opening the view while keeping the intended subject or location readable.",
+        "zh-CN": "相机沿平滑上升摇臂弧线运动，逐步打开视野，并保持目标主体或地点清晰可辨。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 40,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.crane-down",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "aerial",
+      "name": "摇臂下降",
+      "englishName": "Crane Down",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Sweep the camera downward on a smooth descending crane arc, progressively bringing the lower subject or destination into a clearer view.",
+      "localizedPrompts": {
+        "en": "Sweep the camera downward on a smooth descending crane arc, progressively bringing the lower subject or destination into a clearer view.",
+        "zh-CN": "相机沿平滑下降摇臂弧线运动，逐步使下方主体或目标地点更清晰可见。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 41,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.drone-forward",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "aerial",
+      "name": "无人机向前飞行",
+      "englishName": "Drone Forward",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Fly the camera forward through open air at a controlled pace, approaching the intended target while maintaining a continuous aerial viewpoint.",
+      "localizedPrompts": {
+        "en": "Fly the camera forward through open air at a controlled pace, approaching the intended target while maintaining a continuous aerial viewpoint.",
+        "zh-CN": "相机在开阔空中以受控速度向前飞行，逐渐接近目标并保持连贯航拍视点。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 42,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.drone-backward",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "aerial",
+      "name": "无人机后退揭示",
+      "englishName": "Drone Pullback",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Fly the camera backward through open air, keeping the target readable as the surrounding landscape gradually expands into view.",
+      "localizedPrompts": {
+        "en": "Fly the camera backward through open air, keeping the target readable as the surrounding landscape gradually expands into view.",
+        "zh-CN": "相机在空中向后飞行，保持目标清晰可辨，同时周围景观逐步进入更宽视野。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 43,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.drone-rise-reveal",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "compound",
+      "name": "无人机升高揭示",
+      "englishName": "Drone Rise Reveal",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Rise smoothly above a nearby foreground feature, revealing progressively more of the landscape beyond while maintaining stable aerial motion.",
+      "localizedPrompts": {
+        "en": "Rise smoothly above a nearby foreground feature, revealing progressively more of the landscape beyond while maintaining stable aerial motion.",
+        "zh-CN": "相机平滑升至近处前景物体上方，逐步揭示后方更丰富的景观，保持稳定航拍运动。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 44,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.fpv-flight",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "special",
+      "name": "FPV 穿越飞行",
+      "englishName": "FPV Fly-Through",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Fly continuously forward through a navigable route close to environmental surfaces, banking naturally around obstacles without teleporting or cutting.",
+      "localizedPrompts": {
+        "en": "Fly continuously forward through a navigable route close to environmental surfaces, banking naturally around obstacles without teleporting or cutting.",
+        "zh-CN": "相机沿可通行路线连续向前穿越飞行，贴近环境表面并自然侧倾绕开障碍，不瞬移或切镜。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 45,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.fly-through",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "special",
+      "name": "穿过开口",
+      "englishName": "Pass Through Opening",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Glide the camera forward through a visible doorway, window opening or passage into the space beyond, preserving continuous spatial geometry.",
+      "localizedPrompts": {
+        "en": "Glide the camera forward through a visible doorway, window opening or passage into the space beyond, preserving continuous spatial geometry.",
+        "zh-CN": "相机向前平滑穿过可见门洞、窗口或通道，进入后方空间，保持连续空间几何关系。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 46,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.pass-by",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "special",
+      "name": "掠过前景",
+      "englishName": "Foreground Pass-By",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Glide past the edge of a nearby foreground object, allowing it to briefly occupy the side of the frame before revealing the space behind it.",
+      "localizedPrompts": {
+        "en": "Glide past the edge of a nearby foreground object, allowing it to briefly occupy the side of the frame before revealing the space behind it.",
+        "zh-CN": "相机从近处前景物体边缘平滑掠过，让其短暂占据画面侧边，随后揭示后方空间。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 47,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.pov-walk",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "special",
+      "name": "第一人称行进",
+      "englishName": "POV Walking",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Advance through the scene from the character's eye-level viewpoint with subtle natural step-induced vertical motion, keeping the route continuous.",
+      "localizedPrompts": {
+        "en": "Advance through the scene from the character's eye-level viewpoint with subtle natural step-induced vertical motion, keeping the route continuous.",
+        "zh-CN": "从角色眼睛高度的主观视点向前行进，带有轻微自然步行起伏，保持路线连续。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 48,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    },
+    {
+      "id": "motion.spiral-up",
+      "version": 1,
+      "categoryId": "motion",
+      "subcategoryId": "compound",
+      "name": "螺旋上升环绕",
+      "englishName": "Spiral Rise Orbit",
+      "mediaTypes": [
+        "video"
+      ],
+      "prompt": "Travel in a rising spiral around the subject while continuously aiming toward it, gradually increasing elevation without an abrupt camera jump.",
+      "localizedPrompts": {
+        "en": "Travel in a rising spiral around the subject while continuously aiming toward it, gradually increasing elevation without an abrupt camera jump.",
+        "zh-CN": "相机围绕主体沿螺旋上升路径运动，持续朝向主体并逐步提高机位，不出现突发跳变。"
+      },
+      "origin": "builtin",
+      "enabled": true,
+      "sortOrder": 49,
+      "preview": null,
+      "source": {
+        "type": "original-authored",
+        "referenceScope": "category-level",
+        "verification": "not-model-tested"
+      }
+    }
+  ],
+  "usageNotes": [
+    "所有提示词为本次新编写的生成模型视觉引导，不是厂商原文、LUT、相机物理仿真或模型原生参数。品牌、设备、老胶片等用于描述视觉观感，不代表官方合作或真实拍摄。未逐条核验全部历史设备及镜头特征，未进行生成模型 A/B 实测。",
+    "每个条目以中英文并列存储，调用时选一种语言；不要将两种文本同时拼入。用户主体与动作描述放在最前面。预设不应自动加入额外主体、光源、场景、比例或分辨率。",
+    "相机是成像观感；镜头是光学特征；焦距为全画幅等效视野（不是实际硬件焦距）；光圈描述相对景深趋势。真实透视由相机位置决定，景深也受焦距、对焦距离、画幅等影响。鱼眼等非直线投影不得与明确 rectilinear 焦距片段直接并用。",
+    "胶片型号（stock）和规格质感（format）各可选一项；后者可模拟叠加但不是实际设备组合的承诺。电影机与静态胶片、数字机与胶片质感可以作为风格混搭；物理不匹配时提示，不自动禁止。无胶片选择即不添加胶片描述。",
+    "拍摄角度按 height、azimuth、roll、viewpoint 四个子组独立单选。方位以主体自身左右为准；摇镜、平移及画面倾斜以画面左右为准；环绕顺逆时针以俯视轨迹为准。对无明确朝向的主体，方位需由用户指定。高度与视点矛盾（例如顶视+眼睛 POV）应提示。",
+    "运镜默认单选，包含物理移动、光学变化、操机方式；复杂运动以单独复合预设处理。拉焦是焦平面变化而非相机运动，放在运镜面板下的光学子组便于操作。变焦和推拉变焦与静态焦距文本同时使用时，应将焦距说明解释为起始等效视野或省略；不锁死全程焦距。",
+    "视频预设描述相机路径，不默认附加片长、速度数值、镜头剪辑、音效或负面词。快慢仅在选定预设需要时描述。模型不支持负面提示词时不自动塞入独立负面字段。",
+    "所有分类默认未选择（null），不注入任何文字；未选择不是固定镜头。显式选择固定镜头则要传入其提示词。切换预设时重新组装，禁止累加旧文本。",
+    "JSON 是种子数据建议格式，不假设现有 AIGC-Workbench Schema；由 Codex 映射现有字段。没有预览图、预览视频或模型专用参数；后续可新增。"
+  ],
+  "references": [
+    {
+      "name": "ARRI：REVEAL Color Science",
+      "url": "https://www.arri.com/en/learn/camera-systems/image-science/reveal-color-science",
+      "note": "相机及色彩科学参考"
+    },
+    {
+      "name": "ARRI：ALEXA Mini LF",
+      "url": "https://www.arri.com/en/cine-systems/cine-cameras/alexa-mini-lf",
+      "note": "大画幅相机参考"
+    },
+    {
+      "name": "ARRI：ALEXA 35",
+      "url": "https://www.arri.com/en/company/press/press-releases-2022/arri-launches-new-alexa-35-camera",
+      "note": "相机与影像特征参考"
+    },
+    {
+      "name": "Kodak：Motion Picture Camera Films",
+      "url": "https://www.kodak.com/en/motion/products/camera-films/",
+      "note": "电影胶片型号参考"
+    },
+    {
+      "name": "Kodak Alaris：Professional Film Resources",
+      "url": "https://kodakprofessional.com/photographers/resources",
+      "note": "静态摄影胶片技术文档索引；部分型号为历史名称"
+    },
+    {
+      "name": "CineStill：800T in Your Toolbox",
+      "url": "https://print.cinestill.film/blogs/news/cinestill-800t-in-your-toolbox",
+      "note": "800T 光晕参考"
+    },
+    {
+      "name": "Panavision：C Series",
+      "url": "https://www.panavision.com/camera-and-optics/optics/product-detail/c-c-series",
+      "note": "变形宽银幕光学特征参考"
+    },
+    {
+      "name": "Panavision：Optics",
+      "url": "https://www.panavision.com/camera-and-optics/optics",
+      "note": "镜头系列分类参考"
+    },
+    {
+      "name": "Nikon：Understanding Focal Length",
+      "url": "https://www.nikonusa.com/learn-and-explore/c/tips-and-techniques/understanding-focal-length",
+      "note": "焦距及视野参考"
+    },
+    {
+      "name": "Nikon：What is focal length?",
+      "url": "https://www.nikon.co.uk/en_GB/learn-and-explore/magazine/tips-and-tricks/what-is-focal-length-in-photography-a-guide-for-beginners",
+      "note": "焦距、画幅与景深参考"
+    },
+    {
+      "name": "StudioBinder：Camera Shots and Angles",
+      "url": "https://www.studiobinder.com/blog/types-of-camera-shots-angles-in-film/",
+      "note": "机位、视角、运镜术语参考"
+    },
+    {
+      "name": "FXI Studio / FUELED BY IMAGINATION, LLC：AI Video Camera Movements",
+      "url": "https://github.com/fueledximagination/fxi-camera-moves",
+      "note": "运镜分类与描述方法参考；其数据为 CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）；本库重新编写提示词，非原始数据镜像，不包含其示例图或视频。"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "reviewedOn": "2026-12-11",
+  "workbenchRevision": 141,
+  "covers": {
+    "camera.blackmagic-ursa": "previews/51909ae7d695f8ae715b5af06fdd7df8b3f785af430f1ac176fc61df58f18a3b.webp",
+    "lens.spherical": "previews/56d2ceb44650f981d7056388e5489a86a166f9c512917ca8129a153eb498b004.webp",
+    "lens.modern-prime": "previews/7ce29441d487abadc2594f5cd10428b3ab62f9417751d47eece310c8bebbb1d6.webp",
+    "lens.vintage-prime": "previews/191acb4f521214db96444e472ae76b57c062b080ee7ca50348863ac616e9f0ca.webp",
+    "lens.anamorphic": "previews/9f51ceac457e551892375d729b48bd92fb5d929b18bb916a5b5f8f5629933b29.webp",
+    "lens.vintage-anamorphic": "previews/cf33486b77f20779ae95cf76189237f7f5f6b0ebe3e8cc9f4454ec4a89202170.webp",
+    "lens.cooke-speed-panchro": "previews/ea6dccc9890cb61ba9a7177c16c766bc715b0f22a769cbdb3da9875f6de87c0b.webp",
+    "lens.cooke-s4": "previews/af24c65afa9af16457118d9f0271eafffadca9e0a993f2a4e012f35a4dfae21d.webp",
+    "lens.zeiss-master-prime": "previews/8f71d45260a17bddab3e19702e474d6ea213a2f95f8b0307e68169ada60550bb.webp",
+    "lens.zeiss-super-speed": "previews/55cfb7497c63a9e1ac60a6309c077a8e786b4a01a4569aafc164e83fec36a930.webp",
+    "lens.canon-k35": "previews/dcd6b8fc0ab38960ce86a275642d11ab483f122887e469bdb05fdab4fbdbff2b.webp",
+    "lens.panavision-c": "previews/597f2c74e9215551667b6abe5ff35182f84be7b89a6e18bccfa704eac7467a5f.webp",
+    "lens.panavision-primo": "previews/a7dd95000758534681f576ee6ccb244970eaef38d97f7b8b8b95dbdecc6b3abe.webp",
+    "lens.leitz-summilux-c": "previews/9e4a10870dc237b4b9d93ba5143c53925f00122bb4a10166b2988aeb2efd87ea.webp",
+    "lens.angenieux-optimo": "previews/f40e4efc387bcb871155e8c389d21133d7c6c8083390fd58d8a9120f4dd9b439.webp",
+    "lens.petzval": "previews/55db7aa2b9926c1bb930aa5749cdfba32a25b27d2559d3accfc6cb1b8696edb7.webp",
+    "lens.probe": "previews/f2384250a605347cc59c984b5e75778be40cfd2bd79fc220821f5aafdad596f6.webp"
+  }
+}

@@ -1,0 +1,204 @@
+import React, { useMemo, useState } from 'react';
+import { Check, ChevronRight, Eye, Image, LayoutGrid, Plus, Video, X } from 'lucide-react';
+import { composePresets, matchesSearch, searchable, togglePreset } from './prompt-model';
+import { asset, CopyButton, Overlay, SearchField, SourceLink, Status, useLibrary } from './ui';
+
+function PresetCard({ item, selected, onSelect, onPreview }) {
+  return <article className={'preset-card' + (selected ? ' selected' : '')}>
+    <button className="preset-toggle" type="button" aria-pressed={selected} onClick={() => onSelect(item)}>
+      {(item.image || item.video) && <span className="preset-picture">
+        {item.image && <img src={asset(item.image)} alt="" width="640" height="360" loading="lazy" decoding="async" data-unchanged={item.credit?.unchangedImage || undefined}/>}
+        {item.video && <span className="video-indicator" aria-label="含视频预览"><Video size={14}/></span>}
+      </span>}
+      <span className="preset-caption"><span>{item.name}</span>
+        <span className="selection-icon" aria-hidden="true">{selected ? <Check size={16}/> : <Plus size={16}/>}</span>
+      </span>
+    </button>
+    <button className="preset-preview" type="button" onClick={() => onPreview(item)} aria-label={'预览 ' + item.name}>
+      <Eye size={16}/>
+    </button>
+  </article>;
+}
+
+function PresetPreview({ item, language, onClose }) {
+  return <Overlay label={item.name} onClose={onClose} className="preset-overlay">
+    <h2>{item.name}</h2>
+    {item.video ? <video controls playsInline preload="metadata" poster={item.image ? asset(item.image) : undefined}
+      src={asset(item.video)} aria-label={item.name + ' 运镜预览'}/> :
+      item.image && <img className="preset-large" alt={item.name + ' 效果预览'} src={asset(item.image)}/>}
+    {item.credit && <div className="preset-credit">
+      {item.credit.photoModel && <span>图示 {item.credit.photoModel}</span>}
+      <SourceLink source={item.credit}/>
+      {item.credit.licenseUrl && <a className="source-link" href={item.credit.licenseUrl} target="_blank" rel="noreferrer">许可说明</a>}
+      {item.credit.modifications && <small>{item.credit.modifications}</small>}
+    </div>}
+    {item.description && <p>{item.description}</p>}
+    <pre className="prompt-copy">{item.localizedPrompts?.[language] || item.prompt}</pre>
+    <CopyButton text={item.localizedPrompts?.[language] || item.prompt} label="复制此预设"/>
+  </Overlay>;
+}
+
+function SceneField({ scene, setScene }) {
+  return <label className="variable scene"><span>你的画面</span>
+    <textarea rows={4} maxLength={100000} placeholder="例如：黄昏中的街角，一束光落在行人身后。"
+      value={scene} onChange={(event) => setScene(event.target.value)}/>
+  </label>;
+}
+
+function CompositionOutput({ result, full = false }) {
+  return <div className="composition-result">
+    <h3>{full ? '完整提示词' : '最终提示词'}</h3>
+    {result.prompt ? <pre className="prompt-copy" data-testid={full ? 'combination-output' : 'atomic-output'}>{result.prompt}</pre> :
+      <p className="output-placeholder">选择预设或输入画面描述，组合结果会显示在这里。</p>}
+    {result.negative && <details className="negative-output" open={full || undefined}>
+      <summary>负面提示词</summary>
+      <pre className="prompt-copy">{result.negative}</pre>
+      <CopyButton text={result.negative} label="复制负面提示词" className="button secondary" disabled={result.errors.length > 0}/>
+    </details>}
+  </div>;
+}
+
+function CompositionFeedback({ result }) {
+  if (!result.errors.length && !result.warnings.length) return null;
+  return <div className="composer-feedback" aria-live="polite">
+    {result.errors.map((error) => <p className="validation" key={error}>{error}</p>)}
+    {result.warnings.map((warning) => <p key={warning}>{warning}</p>)}
+  </div>;
+}
+
+function CompositionActions({ result, language, setLanguage }) {
+  return <div className="composition-actions">
+    <CopyButton text={result.prompt} disabled={result.errors.length > 0}/>
+    <div className="select-control">
+      <select aria-label="输出语言" value={language} onChange={(event) => setLanguage(event.target.value)}>
+        <option value="en">English</option><option value="zh-CN">中文</option>
+      </select>
+    </div>
+  </div>;
+}
+
+function Composer({ selected, onRemove, onClear, onPreview, scene, setScene, result, media, language, setLanguage }) {
+  return <aside id="preset-composer" className="composer" aria-labelledby="composer-title">
+    <div className="composer-heading">
+      <div>
+        <div className="composer-heading-title">
+          <h2 id="composer-title">提示词组合</h2>
+          <button type="button" className="text-button" onClick={onPreview}>
+            <LayoutGrid size={15}/>组合预览
+          </button>
+        </div>
+        <p>已选 {selected.length} 项预设</p>
+      </div>
+      {selected.length > 0 && <button type="button" className="text-button composer-clear" onClick={onClear}>清空预设</button>}
+    </div>
+    {selected.length > 0 && <div className="selected-pills" aria-label="已选预设">
+      {selected.map((item) => <button key={item.id} type="button" className="pill selected-pill"
+        data-paused={!item.mediaTypes.includes(media) || undefined}
+        aria-label={'移除 ' + item.name} onClick={() => onRemove(item.id)}>{item.name}<X size={13}/></button>)}
+    </div>}
+    <SceneField scene={scene} setScene={setScene}/>
+    <CompositionOutput result={result}/>
+    <CompositionFeedback result={result}/>
+    <CompositionActions result={result} language={language} setLanguage={setLanguage}/>
+    <a className="button secondary mobile-back-to-presets" href="#preset-collection">继续选预设</a>
+  </aside>;
+}
+
+function CombinationPreview({ selected, media, onRemove, result, scene, setScene, language, setLanguage, onClose }) {
+  return <Overlay label="组合预览" className="combination-overlay" onClose={onClose}>
+    <header className="combination-heading"><h2>组合预览</h2><p aria-live="polite">已选 {selected.length} 项预设</p></header>
+    {selected.length > 0 ? <div className="combination-grid" aria-label="已选预设卡片">
+      {selected.map((item) => <article key={item.id} className="preset-card combination-card">
+        {(item.image || item.video) && <div className="preset-picture">
+          {item.image && <img src={asset(item.image)} width="640" height="360" alt="" loading="lazy" decoding="async" data-unchanged={item.credit?.unchangedImage || undefined}/>}
+          {!item.mediaTypes.includes(media) && <span className="combination-paused">已暂停应用</span>}
+        </div>}
+        <h3>{item.name}</h3>
+        <button type="button" className="preset-preview" onClick={() => onRemove(item.id)}
+          aria-label={'移除 ' + item.name} title={'移除 ' + item.name}><X size={16}/></button>
+      </article>)}
+    </div> : <p className="combination-empty">还没有选择预设。</p>}
+    <SceneField scene={scene} setScene={setScene}/>
+    <CompositionOutput result={result} full/>
+    <CompositionFeedback result={result}/>
+    <CompositionActions result={result} language={language} setLanguage={setLanguage}/>
+  </Overlay>;
+}
+
+export function CineLex() {
+  const load = useLibrary('library/cinelex.json');
+  const [media, setMedia] = useState('image');
+  const [language, setLanguage] = useState('en');
+  const [categoryId, setCategoryId] = useState('camera');
+  const [subcategoryId, setSubcategoryId] = useState('');
+  const [query, setQuery] = useState('');
+  const [selected, setSelected] = useState([]);
+  const [scene, setScene] = useState('');
+  const [preview, setPreview] = useState(null);
+  const [combinationOpen, setCombinationOpen] = useState(false);
+  const { categories, presets } = load.data || { categories: [], presets: [] };
+  const categoryMap = useMemo(() => new Map(categories.map((item) => [item.id, item])), [categories]);
+  const availableCategories = categories.filter((item) => item.mediaTypes.includes(media));
+  const activeCategory = availableCategories.find((item) => item.id === categoryId);
+  const activeSub = activeCategory?.subcategories.find((item) => item.id === subcategoryId);
+  const filtered = presets.filter((item) => item.mediaTypes.includes(media) && (!activeCategory || item.categoryId === activeCategory.id) &&
+    (!activeSub || item.subcategoryId === activeSub.id) && matchesSearch(searchable(item.name, item.englishName, item.description, item.tags), query))
+    .sort((a, b) => categoryMap.get(a.categoryId).sortOrder - categoryMap.get(b.categoryId).sortOrder || a.sortOrder - b.sortOrder);
+  const result = useMemo(() => composePresets({ categories, selected, scene, media, language }), [categories, selected, scene, media, language]);
+  const chosen = new Set(selected.map((item) => item.id));
+
+  function select(item) {
+    setSelected((current) => togglePreset(current, item, categoryMap.get(item.categoryId)));
+  }
+
+  function remove(id) {
+    setSelected((items) => items.filter((item) => item.id !== id));
+  }
+
+  if (!load.data) return <main className="shell"><Status state={load}/></main>;
+  return <main className="shell cinelex-page">
+    <section className="cinelex-heading">
+      <h1>CineLex<span>原子预设</span></h1>
+      <p>从镜头到光影，按类别挑选预设，组合成一份提示词。</p>
+    </section>
+    <div className="cinelex-workspace">
+      <section id="preset-collection" className="preset-library" aria-labelledby="preset-library-title">
+        <div className="preset-toolbar">
+          <h2 id="preset-library-title">选择预设</h2>
+          <div className="preset-toolbar-actions">
+            <SearchField value={query} onChange={setQuery} placeholder={activeCategory ? '搜索' + activeCategory.name : '搜索原子预设'} label="搜索预设"/>
+            <div className="segmented" role="group" aria-label="媒体类型">
+              <button type="button" aria-pressed={media === 'image'} onClick={() => setMedia('image')}><Image size={16}/>图片</button>
+              <button type="button" aria-pressed={media === 'video'} onClick={() => setMedia('video')}><Video size={16}/>视频</button>
+            </div>
+          </div>
+        </div>
+        <div className="facet-bar preset-categories" role="group" aria-label="预设类别">
+          {[{ id: '', name: '全部' }, ...availableCategories].map((item) =>
+            <button key={item.id} type="button" className="pill" aria-pressed={item.id === (activeCategory?.id || '')}
+              onClick={() => { setCategoryId(item.id); setSubcategoryId(''); }}>{item.name}</button>)}
+        </div>
+        <div className="preset-location">
+          <div className="preset-subcategories">
+            {activeCategory?.subcategories.length > 0 && <><ChevronRight size={15}/>
+              {[{ id: '', name: '全部' }, ...activeCategory.subcategories].map((item) =>
+                <button key={item.id} type="button" aria-pressed={item.id === (activeSub?.id || '')}
+                  onClick={() => setSubcategoryId(item.id)}>{item.name}</button>)}</>}
+          </div>
+          <span className="result-count">{filtered.length} 项</span>
+        </div>
+        {filtered.length > 0 ? <div className="presets-grid">
+          {filtered.map((item) => <PresetCard key={item.id} item={item} selected={chosen.has(item.id)} onSelect={select} onPreview={setPreview}/>)}
+        </div> : <div className="empty-state"><p>没有匹配的预设。</p>
+          <button className="button secondary" type="button" onClick={() => { setQuery(''); setCategoryId(''); setSubcategoryId(''); }}>清除筛选</button></div>}
+      </section>
+      <Composer selected={selected} onRemove={remove} onClear={() => setSelected([])} onPreview={() => setCombinationOpen(true)}
+        scene={scene} setScene={setScene} result={result} media={media} language={language} setLanguage={setLanguage}/>
+    </div>
+    <a className="button primary mobile-composer-link" href="#preset-composer">提示词组合{selected.length ? '（' + selected.length + '）' : ''}</a>
+    {combinationOpen && <CombinationPreview selected={selected} media={media} result={result}
+      onRemove={remove} scene={scene} setScene={setScene} language={language} setLanguage={setLanguage}
+      onClose={() => setCombinationOpen(false)}/>}
+    {preview && <PresetPreview item={preview} language={language} onClose={() => setPreview(null)}/>}
+  </main>;
+}

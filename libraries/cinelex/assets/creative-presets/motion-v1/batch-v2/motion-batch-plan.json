@@ -1,0 +1,745 @@
+{
+  "schemaVersion": "1.0.0",
+  "status": "bound-and-verified-awaiting-visual-review",
+  "render": {
+    "resolution": "640x360",
+    "sourceFps": 20,
+    "outputFps": 20,
+    "durationSeconds": 4,
+    "audio": "none",
+    "frameInterpolation": "none"
+  },
+  "models": {
+    "executive": "The_Female_Executive.glb",
+    "elder": "Elder.glb",
+    "athletic": "Athletic_woman.glb"
+  },
+  "entries": [
+    {
+      "id": "motion.static",
+      "modelGroup": "executive",
+      "movement": "static"
+    },
+    {
+      "id": "motion.pan-left",
+      "modelGroup": "executive",
+      "movement": "pan-left"
+    },
+    {
+      "id": "motion.pan-right",
+      "modelGroup": "executive",
+      "movement": "pan-right"
+    },
+    {
+      "id": "motion.tilt-up",
+      "modelGroup": "executive",
+      "movement": "tilt-up"
+    },
+    {
+      "id": "motion.tilt-down",
+      "modelGroup": "executive",
+      "movement": "tilt-down"
+    },
+    {
+      "id": "motion.whip-pan-left",
+      "modelGroup": "athletic",
+      "movement": "whip-pan-left",
+      "revision": "motion-whip-person-to-wall-v3",
+      "modifications": "人物居中半身起幅，快速向左/右甩动120度至墙面；主要转动约0.4秒；封面取人物起幅；80帧原生20fps、4秒静音H.264。"
+    },
+    {
+      "id": "motion.whip-pan-right",
+      "modelGroup": "athletic",
+      "movement": "whip-pan-right",
+      "revision": "motion-whip-person-to-wall-v3",
+      "modifications": "人物居中半身起幅，快速向左/右甩动120度至墙面；主要转动约0.4秒；封面取人物起幅；80帧原生20fps、4秒静音H.264。"
+    },
+    {
+      "id": "motion.roll-clockwise",
+      "modelGroup": "executive",
+      "movement": "roll-clockwise"
+    },
+    {
+      "id": "motion.roll-counterclockwise",
+      "modelGroup": "executive",
+      "movement": "roll-counterclockwise"
+    },
+    {
+      "id": "motion.dolly-in",
+      "modelGroup": "executive",
+      "movement": "dolly-in"
+    },
+    {
+      "id": "motion.dolly-out",
+      "modelGroup": "executive",
+      "movement": "dolly-out"
+    },
+    {
+      "id": "motion.fast-dolly-in",
+      "modelGroup": "athletic",
+      "movement": "fast-dolly-in"
+    },
+    {
+      "id": "motion.fast-dolly-out",
+      "modelGroup": "athletic",
+      "movement": "fast-dolly-out"
+    },
+    {
+      "id": "motion.truck-left",
+      "modelGroup": "executive",
+      "movement": "truck-left"
+    },
+    {
+      "id": "motion.truck-right",
+      "modelGroup": "executive",
+      "movement": "truck-right"
+    },
+    {
+      "id": "motion.pedestal-up",
+      "modelGroup": "executive",
+      "movement": "pedestal-up"
+    },
+    {
+      "id": "motion.pedestal-down",
+      "modelGroup": "executive",
+      "movement": "pedestal-down"
+    },
+    {
+      "id": "motion.slider-reveal",
+      "modelGroup": "executive",
+      "movement": "slider-reveal"
+    },
+    {
+      "id": "motion.arc-left",
+      "modelGroup": "executive",
+      "movement": "arc-left"
+    },
+    {
+      "id": "motion.arc-right",
+      "modelGroup": "executive",
+      "movement": "arc-right"
+    },
+    {
+      "id": "motion.orbit-180-cw",
+      "modelGroup": "elder",
+      "movement": "orbit-180-cw"
+    },
+    {
+      "id": "motion.orbit-180-ccw",
+      "modelGroup": "elder",
+      "movement": "orbit-180-ccw"
+    },
+    {
+      "id": "motion.orbit-360-cw",
+      "modelGroup": "elder",
+      "movement": "orbit-360-cw"
+    },
+    {
+      "id": "motion.orbit-360-ccw",
+      "modelGroup": "elder",
+      "movement": "orbit-360-ccw"
+    },
+    {
+      "id": "motion.follow-behind",
+      "modelGroup": "elder",
+      "movement": "follow-behind"
+    },
+    {
+      "id": "motion.front-tracking",
+      "modelGroup": "elder",
+      "movement": "front-tracking"
+    },
+    {
+      "id": "motion.side-tracking",
+      "modelGroup": "athletic",
+      "movement": "side-tracking"
+    },
+    {
+      "id": "motion.chase",
+      "modelGroup": "athletic",
+      "movement": "chase"
+    },
+    {
+      "id": "motion.handheld",
+      "modelGroup": "athletic",
+      "movement": "handheld"
+    },
+    {
+      "id": "motion.steadicam",
+      "modelGroup": "executive",
+      "movement": "steadicam"
+    },
+    {
+      "id": "motion.body-mounted",
+      "modelGroup": "athletic",
+      "movement": "body-mounted"
+    },
+    {
+      "id": "motion.zoom-in",
+      "modelGroup": "executive",
+      "movement": "zoom-in"
+    },
+    {
+      "id": "motion.zoom-out",
+      "modelGroup": "executive",
+      "movement": "zoom-out"
+    },
+    {
+      "id": "motion.crash-zoom-in",
+      "modelGroup": "elder",
+      "movement": "crash-zoom-in"
+    },
+    {
+      "id": "motion.crash-zoom-out",
+      "modelGroup": "elder",
+      "movement": "crash-zoom-out"
+    },
+    {
+      "id": "motion.rack-focus-near-far",
+      "modelGroup": "executive",
+      "movement": "rack-focus-near-far"
+    },
+    {
+      "id": "motion.rack-focus-far-near",
+      "modelGroup": "executive",
+      "movement": "rack-focus-far-near"
+    },
+    {
+      "id": "motion.dolly-zoom-in",
+      "modelGroup": "elder",
+      "movement": "dolly-zoom-in"
+    },
+    {
+      "id": "motion.dolly-zoom-out",
+      "modelGroup": "elder",
+      "movement": "dolly-zoom-out"
+    },
+    {
+      "id": "motion.crane-up",
+      "modelGroup": "elder",
+      "movement": "crane-up"
+    },
+    {
+      "id": "motion.crane-down",
+      "modelGroup": "elder",
+      "movement": "crane-down"
+    },
+    {
+      "id": "motion.drone-forward",
+      "modelGroup": "athletic",
+      "movement": "drone-forward"
+    },
+    {
+      "id": "motion.drone-backward",
+      "modelGroup": "athletic",
+      "movement": "drone-backward"
+    },
+    {
+      "id": "motion.drone-rise-reveal",
+      "modelGroup": "elder",
+      "movement": "drone-rise-reveal"
+    },
+    {
+      "id": "motion.fpv-flight",
+      "modelGroup": "athletic",
+      "movement": "fpv-flight"
+    },
+    {
+      "id": "motion.fly-through",
+      "modelGroup": "athletic",
+      "movement": "fly-through"
+    },
+    {
+      "id": "motion.pass-by",
+      "modelGroup": "athletic",
+      "movement": "pass-by"
+    },
+    {
+      "id": "motion.pov-walk",
+      "modelGroup": "athletic",
+      "movement": "pov-walk"
+    },
+    {
+      "id": "motion.spiral-up",
+      "modelGroup": "athletic",
+      "movement": "spiral-up"
+    }
+  ],
+  "revisionRationale": {
+    "defaultFraming": "膝上或半身，基础机距约3米，环绕半径2.05米",
+    "panDegrees": 70,
+    "whipPanDegrees": 120,
+    "whipPanActiveSeconds": 0.4,
+    "dollyDistanceMeters": [
+      5.4,
+      2.2
+    ],
+    "fastDollyActiveSeconds": 0.68,
+    "dollyZoomDistanceMeters": [
+      5.6,
+      1.75
+    ],
+    "dollyZoomLensMm": [
+      89.6,
+      28.0
+    ],
+    "tracking": "角色根节点前进4.8米并摆腿摆臂，追逐前进7.6米并采用跑步步态",
+    "fpv": "12米S形穿越，侧倾约28度，俯冲并爬升",
+    "flyThrough": "实际穿过新增框架开口",
+    "rackFocus": "f/0.65前景球体与后景人物焦点互换",
+    "spiralUp": "完整环绕360度同时上升3.4米",
+    "pov": "眼高前进、步行起伏及轻微横向摆动",
+    "whipFraming": "人物居中起幅，分别向左/右甩动120度至墙面"
+  },
+  "output": {
+    "revision": 100,
+    "assets": [
+      {
+        "id": "motion.static",
+        "modelGroup": "executive",
+        "movement": "static",
+        "image": "previews/motion/motion.static.webp",
+        "video": "previews/motion/motion.static.mp4",
+        "imageSha256": "d3c5fed8ac6cdf6bf786d0c258bdb23625d6a46f433b53910db29c91db063bd1",
+        "videoSha256": "07df031fb0ff85d6066c13f104a669f0dc3a2213afdbfb7644bd1aa1c2181fbe"
+      },
+      {
+        "id": "motion.pan-left",
+        "modelGroup": "executive",
+        "movement": "pan-left",
+        "image": "previews/motion/motion.pan-left.webp",
+        "video": "previews/motion/motion.pan-left.mp4",
+        "imageSha256": "3ab8c0b848819b90a6faa45a54ab8d347ebe577efda07430704f0773e6e443ca",
+        "videoSha256": "4fc59d324e665ffbc0cce57d2b5c0c567dabb76392cf19876c28984f2e8858f3"
+      },
+      {
+        "id": "motion.pan-right",
+        "modelGroup": "executive",
+        "movement": "pan-right",
+        "image": "previews/motion/motion.pan-right.webp",
+        "video": "previews/motion/motion.pan-right.mp4",
+        "imageSha256": "e9d66cf1315fb73d7d3511cf5de2b16bb2dea6c8c7070382c24d8394cf5b0ad9",
+        "videoSha256": "90cea14f2311eda2746cb32522f9c58c324e6c55b7f5b6776147d347fb5f40bb"
+      },
+      {
+        "id": "motion.tilt-up",
+        "modelGroup": "executive",
+        "movement": "tilt-up",
+        "image": "previews/motion/motion.tilt-up.webp",
+        "video": "previews/motion/motion.tilt-up.mp4",
+        "imageSha256": "7e0b1f3221b69446a8bf6e0397e84c26720b93894203462ebfb4ef9b4f1df60d",
+        "videoSha256": "739740c7a8f6471e3a87888a97cc5d441bf407a1ee3b5bdf7d5ea3656bd8ce10"
+      },
+      {
+        "id": "motion.tilt-down",
+        "modelGroup": "executive",
+        "movement": "tilt-down",
+        "image": "previews/motion/motion.tilt-down.webp",
+        "video": "previews/motion/motion.tilt-down.mp4",
+        "imageSha256": "7fe94294b0fb2c71dd2b1f576d4d8cea9deb89bcee15af13df9f59935ff00358",
+        "videoSha256": "38138b5cf14660a8c5b96c2a4bd033716d8f4bffe9beb67dcf628165d919db36"
+      },
+      {
+        "id": "motion.whip-pan-left",
+        "modelGroup": "athletic",
+        "movement": "whip-pan-left",
+        "revision": "motion-whip-person-to-wall-v3",
+        "modifications": "人物居中半身起幅，快速向左/右甩动120度至墙面；主要转动约0.4秒；封面取人物起幅；80帧原生20fps、4秒静音H.264。",
+        "image": "previews/motion/motion.whip-pan-left.webp",
+        "video": "previews/motion/motion.whip-pan-left.mp4",
+        "imageSha256": "1588c8e4420750cf99ef8cfbb3621baa3e15f79ec4157ee537d88bbd53599cb4",
+        "videoSha256": "baf66695da034145befc051c1088105d083ccb5df73f89b98b3bf6e6ea138d4d"
+      },
+      {
+        "id": "motion.whip-pan-right",
+        "modelGroup": "athletic",
+        "movement": "whip-pan-right",
+        "revision": "motion-whip-person-to-wall-v3",
+        "modifications": "人物居中半身起幅，快速向左/右甩动120度至墙面；主要转动约0.4秒；封面取人物起幅；80帧原生20fps、4秒静音H.264。",
+        "image": "previews/motion/motion.whip-pan-right.webp",
+        "video": "previews/motion/motion.whip-pan-right.mp4",
+        "imageSha256": "1588c8e4420750cf99ef8cfbb3621baa3e15f79ec4157ee537d88bbd53599cb4",
+        "videoSha256": "347f9057fbc7042ffefb854b7814d5239c71d83cf8589118ba67b9f72350a0ef"
+      },
+      {
+        "id": "motion.roll-clockwise",
+        "modelGroup": "executive",
+        "movement": "roll-clockwise",
+        "image": "previews/motion/motion.roll-clockwise.webp",
+        "video": "previews/motion/motion.roll-clockwise.mp4",
+        "imageSha256": "0dff78c3a4dd20367a84eada4f3cd828acf819b622c1f14516a477d1ca534ac6",
+        "videoSha256": "a7ac60d2c8edff44c23b15ce4e011e5b04e8128f1b0eef85bb7cf5955207feca"
+      },
+      {
+        "id": "motion.roll-counterclockwise",
+        "modelGroup": "executive",
+        "movement": "roll-counterclockwise",
+        "image": "previews/motion/motion.roll-counterclockwise.webp",
+        "video": "previews/motion/motion.roll-counterclockwise.mp4",
+        "imageSha256": "45dde83a2d6185626da5291ceadaa799c728abbd32662e17dd7f6e1e37835aff",
+        "videoSha256": "50e5b700628a86bd8f187bed9d4de9e0f0ff8007352170560bca547ab3624a02"
+      },
+      {
+        "id": "motion.dolly-in",
+        "modelGroup": "executive",
+        "movement": "dolly-in",
+        "image": "previews/motion/motion.dolly-in.webp",
+        "video": "previews/motion/motion.dolly-in.mp4",
+        "imageSha256": "6eb9076b960b593fc55daf2229f44a6f0151c209fe339d39c2f7fdd908e4ec4c",
+        "videoSha256": "d64d315a18e7202923691013966e09c735262bf8629cfdc6c156dd80f12c3e6e"
+      },
+      {
+        "id": "motion.dolly-out",
+        "modelGroup": "executive",
+        "movement": "dolly-out",
+        "image": "previews/motion/motion.dolly-out.webp",
+        "video": "previews/motion/motion.dolly-out.mp4",
+        "imageSha256": "68ea693b191299588897e963053cfded04844e0f6f3ea699ed534d074fe05346",
+        "videoSha256": "b7c22a3a643f347c37f17cf26faddbad162a8ef0ddade431f9954f86f1ff899b"
+      },
+      {
+        "id": "motion.fast-dolly-in",
+        "modelGroup": "athletic",
+        "movement": "fast-dolly-in",
+        "image": "previews/motion/motion.fast-dolly-in.webp",
+        "video": "previews/motion/motion.fast-dolly-in.mp4",
+        "imageSha256": "af76f7d18f7181aec851ceb29b42f4aa9dc5f904c375ce7fbdc5971c83083532",
+        "videoSha256": "50e719dc468ccb4c2919d7fbaab2fe0145dd734a1658a6ed1155e99d87818eee"
+      },
+      {
+        "id": "motion.fast-dolly-out",
+        "modelGroup": "athletic",
+        "movement": "fast-dolly-out",
+        "image": "previews/motion/motion.fast-dolly-out.webp",
+        "video": "previews/motion/motion.fast-dolly-out.mp4",
+        "imageSha256": "4f88a61dfd23779d6464338ecd6389b47afc060d91a544e0ca59a1246bf6cca6",
+        "videoSha256": "190073172e9e5439f6be4b119df4e3588b10c537eda82b9a9b4805c875d06c9c"
+      },
+      {
+        "id": "motion.truck-left",
+        "modelGroup": "executive",
+        "movement": "truck-left",
+        "image": "previews/motion/motion.truck-left.webp",
+        "video": "previews/motion/motion.truck-left.mp4",
+        "imageSha256": "9a486be00e190c7954ff04215775ce2d1abb5c1bcbe554eaabdd79f5a1c57b41",
+        "videoSha256": "0056253cc73e7d13f7fd61ea30895abdee7556cfc36d12a37d12c409a5da281b"
+      },
+      {
+        "id": "motion.truck-right",
+        "modelGroup": "executive",
+        "movement": "truck-right",
+        "image": "previews/motion/motion.truck-right.webp",
+        "video": "previews/motion/motion.truck-right.mp4",
+        "imageSha256": "c239165dd07c01ffe20e6ec52cc0815cfd21f55cd807a08af6744cb032f0e7fe",
+        "videoSha256": "5e53276739d7b3bbbd06384d762bccebd04826b7ffc6d2de50cc47d63d81971e"
+      },
+      {
+        "id": "motion.pedestal-up",
+        "modelGroup": "executive",
+        "movement": "pedestal-up",
+        "image": "previews/motion/motion.pedestal-up.webp",
+        "video": "previews/motion/motion.pedestal-up.mp4",
+        "imageSha256": "d5aa8bc93580770c96255c827bfac977fa67896bd3c8c7a2cb0162d154480536",
+        "videoSha256": "6959da191b68a89cd7e5d8a4ea1526367f8d3ecafcb3017cba9582857da22b36"
+      },
+      {
+        "id": "motion.pedestal-down",
+        "modelGroup": "executive",
+        "movement": "pedestal-down",
+        "image": "previews/motion/motion.pedestal-down.webp",
+        "video": "previews/motion/motion.pedestal-down.mp4",
+        "imageSha256": "ca6f6c11346b7c79da6aaf3ec61244d3044fabd46a7020ccc02bd82d63fc56b3",
+        "videoSha256": "4245babf486ab8b9f202cef2a42923b1b76bd0bf1fa4a58618b3979ef06a2259"
+      },
+      {
+        "id": "motion.slider-reveal",
+        "modelGroup": "executive",
+        "movement": "slider-reveal",
+        "image": "previews/motion/motion.slider-reveal.webp",
+        "video": "previews/motion/motion.slider-reveal.mp4",
+        "imageSha256": "9f6cc0cf20125caf72e02f79311f8b5368dc8cfa0f3d85fecb57db1ec2e53ca6",
+        "videoSha256": "0ec26f635dd62dea346bb7e3f1daf76ea24450a7bd659cfd25e9dcbda6befcec"
+      },
+      {
+        "id": "motion.arc-left",
+        "modelGroup": "executive",
+        "movement": "arc-left",
+        "image": "previews/motion/motion.arc-left.webp",
+        "video": "previews/motion/motion.arc-left.mp4",
+        "imageSha256": "4a17cd4d6ae85747ffd93454227105ad5feb50037d36db7f76e3c4857e5427da",
+        "videoSha256": "3316e008b1e93f9d595337bbd173c8020600e2c1781318946381809e573bf99f"
+      },
+      {
+        "id": "motion.arc-right",
+        "modelGroup": "executive",
+        "movement": "arc-right",
+        "image": "previews/motion/motion.arc-right.webp",
+        "video": "previews/motion/motion.arc-right.mp4",
+        "imageSha256": "fe30178d46430c2dd47bda85f190b9c8ff80406384f10f9ff1cb59386500dfc6",
+        "videoSha256": "e23f059c80a42420ce9a09577d3e6004745b43239b39cb2e3c83bc7437a14145"
+      },
+      {
+        "id": "motion.orbit-180-cw",
+        "modelGroup": "elder",
+        "movement": "orbit-180-cw",
+        "image": "previews/motion/motion.orbit-180-cw.webp",
+        "video": "previews/motion/motion.orbit-180-cw.mp4",
+        "imageSha256": "2eb800712f0dc39f56cd15aa8f1be1de5bfc74e51620c1944be94813d9c37ca2",
+        "videoSha256": "c8f82bb25f473f67a1c7208e41e8672e2dc2e514dd92565c79e04d3f55a88f5c"
+      },
+      {
+        "id": "motion.orbit-180-ccw",
+        "modelGroup": "elder",
+        "movement": "orbit-180-ccw",
+        "image": "previews/motion/motion.orbit-180-ccw.webp",
+        "video": "previews/motion/motion.orbit-180-ccw.mp4",
+        "imageSha256": "2dfe1eea22d882b6b08d14332584a5c3f47e91655f7a3276c4bda589a4b8936d",
+        "videoSha256": "d27e3d171d3ff5b91f920290baa707d712e21ab9b35c1b2cbe9e98d1179c08ed"
+      },
+      {
+        "id": "motion.orbit-360-cw",
+        "modelGroup": "elder",
+        "movement": "orbit-360-cw",
+        "image": "previews/motion/motion.orbit-360-cw.webp",
+        "video": "previews/motion/motion.orbit-360-cw.mp4",
+        "imageSha256": "59a5d5b7549ca8003b832a912ee4d391c367cfb190fc4589511f924538945993",
+        "videoSha256": "6d1d724bbbf75a13923805e2233b78be37ba5ea559a4dc0cd8289847a2d66eeb"
+      },
+      {
+        "id": "motion.orbit-360-ccw",
+        "modelGroup": "elder",
+        "movement": "orbit-360-ccw",
+        "image": "previews/motion/motion.orbit-360-ccw.webp",
+        "video": "previews/motion/motion.orbit-360-ccw.mp4",
+        "imageSha256": "edf129164f097ff368c09392d915a4581f721c15bb453d0b32a7fae061e978b8",
+        "videoSha256": "942850a177f19e1e20fa20e0b5f52a8552cea67498078332bb404df028212c23"
+      },
+      {
+        "id": "motion.follow-behind",
+        "modelGroup": "elder",
+        "movement": "follow-behind",
+        "image": "previews/motion/motion.follow-behind.webp",
+        "video": "previews/motion/motion.follow-behind.mp4",
+        "imageSha256": "286e81afd3e6fdf82af99ed072ce9b5dd7bfb41c0d4cd05dd37df8d39b4bd303",
+        "videoSha256": "2457c04f8a461d73e96431785cc70174ca8d39acf990353106ac1c34a4646e84"
+      },
+      {
+        "id": "motion.front-tracking",
+        "modelGroup": "elder",
+        "movement": "front-tracking",
+        "image": "previews/motion/motion.front-tracking.webp",
+        "video": "previews/motion/motion.front-tracking.mp4",
+        "imageSha256": "874d3b7d09a0b235d004aac589734b3b169751e97d83a5d3d143d9a3612f05c9",
+        "videoSha256": "a33673f91ef829d24b14debb53894b5c03f4f93e323cebfa5eb9e6970b60d67b"
+      },
+      {
+        "id": "motion.side-tracking",
+        "modelGroup": "athletic",
+        "movement": "side-tracking",
+        "image": "previews/motion/motion.side-tracking.webp",
+        "video": "previews/motion/motion.side-tracking.mp4",
+        "imageSha256": "d12338226ac60b1147c0f0dbe38263c290dd6ed53ac315e57e66bb4292bc93d2",
+        "videoSha256": "67b3d4e9d4b4f25f078c84b856d7185ebb6970e589ebae3b65eb2e775d531b0d"
+      },
+      {
+        "id": "motion.chase",
+        "modelGroup": "athletic",
+        "movement": "chase",
+        "image": "previews/motion/motion.chase.webp",
+        "video": "previews/motion/motion.chase.mp4",
+        "imageSha256": "901f6a7d5193d6e280379c7d9e2437355e9856c2cc09c419bd7c0611c0a9fc5e",
+        "videoSha256": "c151da0a49d75ca6f6e8bddf29f29da4e135cd72a99546cbde90fb6c45dfaea0"
+      },
+      {
+        "id": "motion.handheld",
+        "modelGroup": "athletic",
+        "movement": "handheld",
+        "image": "previews/motion/motion.handheld.webp",
+        "video": "previews/motion/motion.handheld.mp4",
+        "imageSha256": "b5eae3d7b84728326599e38da723108033e58c8ffc4ba14ede16349dbdda6e64",
+        "videoSha256": "87b14d91d97cc1b209c5569186fd7071e954f5d793cf4497e33571a7bd77cc52"
+      },
+      {
+        "id": "motion.steadicam",
+        "modelGroup": "executive",
+        "movement": "steadicam",
+        "image": "previews/motion/motion.steadicam.webp",
+        "video": "previews/motion/motion.steadicam.mp4",
+        "imageSha256": "f30a41a4a40c5ce2efc1e8b5f8e9bcc617de2899355ca7d61721586e667fe1b7",
+        "videoSha256": "62f1a04dab2b40aa42eadae3867f950205f22f4930f976d60ae7f29ff2241f41"
+      },
+      {
+        "id": "motion.body-mounted",
+        "modelGroup": "athletic",
+        "movement": "body-mounted",
+        "image": "previews/motion/motion.body-mounted.webp",
+        "video": "previews/motion/motion.body-mounted.mp4",
+        "imageSha256": "356da763d23fa6ecf8a49f536342f51beed38c00b9e5f525210e4c833622c4ec",
+        "videoSha256": "969c9811703ce92ef1a4f00b012a46a8d64e5e797e9ef8110c3e33f13009426c"
+      },
+      {
+        "id": "motion.zoom-in",
+        "modelGroup": "executive",
+        "movement": "zoom-in",
+        "image": "previews/motion/motion.zoom-in.webp",
+        "video": "previews/motion/motion.zoom-in.mp4",
+        "imageSha256": "1369c0bd8b61f8e28b6582c843de3e6a51a3841bbbeece05df35e92224160a27",
+        "videoSha256": "c53e58051677635ddc399198cea0aa5a16ffae8882684798a5e1c057d17d320d"
+      },
+      {
+        "id": "motion.zoom-out",
+        "modelGroup": "executive",
+        "movement": "zoom-out",
+        "image": "previews/motion/motion.zoom-out.webp",
+        "video": "previews/motion/motion.zoom-out.mp4",
+        "imageSha256": "1ae988baddd94411b692991d4156be8c3cd301b8d6b0cd13f136dcc72880f325",
+        "videoSha256": "724d6afc5e6ef928937b591d6d946d474a6cd8a8a7a11e61cfc0d781dd9b66ea"
+      },
+      {
+        "id": "motion.crash-zoom-in",
+        "modelGroup": "elder",
+        "movement": "crash-zoom-in",
+        "image": "previews/motion/motion.crash-zoom-in.webp",
+        "video": "previews/motion/motion.crash-zoom-in.mp4",
+        "imageSha256": "c6bf6e9b22feb71e904f5bd0776c6b88544b896f20a7e9f76f22d1339c6fc5b7",
+        "videoSha256": "999da4eded11c64c61d66d485d92ee17ac1b254892e8189c215aa32859d57d3e"
+      },
+      {
+        "id": "motion.crash-zoom-out",
+        "modelGroup": "elder",
+        "movement": "crash-zoom-out",
+        "image": "previews/motion/motion.crash-zoom-out.webp",
+        "video": "previews/motion/motion.crash-zoom-out.mp4",
+        "imageSha256": "86b8a8a3de1dedfb5725fec2db14bcd38ae9e05db6a7504bbe9678b8fc58cc33",
+        "videoSha256": "fe16fd3044f1f70a9e042fbae6ba444f1239baa85c2e32104cf5e69a7d70c52c"
+      },
+      {
+        "id": "motion.rack-focus-near-far",
+        "modelGroup": "executive",
+        "movement": "rack-focus-near-far",
+        "image": "previews/motion/motion.rack-focus-near-far.webp",
+        "video": "previews/motion/motion.rack-focus-near-far.mp4",
+        "imageSha256": "4ddc9273a8521c765dbf514038ab046b0e4c755f5c9c125ff9f9f3447cadb66c",
+        "videoSha256": "a1987e7291b83f2d886c561688c78f5d01ecd9767b50d622fbe517f499484cf5"
+      },
+      {
+        "id": "motion.rack-focus-far-near",
+        "modelGroup": "executive",
+        "movement": "rack-focus-far-near",
+        "image": "previews/motion/motion.rack-focus-far-near.webp",
+        "video": "previews/motion/motion.rack-focus-far-near.mp4",
+        "imageSha256": "c453be49990fec61f85620499351b9974643b6d540fa4e3cfaddb0d183e2ff1f",
+        "videoSha256": "b412f61145368aed418515f5aa37c352f96b6e25a3bd0581f85007d9b8acf74d"
+      },
+      {
+        "id": "motion.dolly-zoom-in",
+        "modelGroup": "elder",
+        "movement": "dolly-zoom-in",
+        "image": "previews/motion/motion.dolly-zoom-in.webp",
+        "video": "previews/motion/motion.dolly-zoom-in.mp4",
+        "imageSha256": "10a430abdcb1586c5e938ec47ca50265cf4c35a411dfcc8d1f6f606b0e8b80d6",
+        "videoSha256": "ca882e4378e37d666a479b83219639f7219a031d7b558de857664372c37771c6"
+      },
+      {
+        "id": "motion.dolly-zoom-out",
+        "modelGroup": "elder",
+        "movement": "dolly-zoom-out",
+        "image": "previews/motion/motion.dolly-zoom-out.webp",
+        "video": "previews/motion/motion.dolly-zoom-out.mp4",
+        "imageSha256": "0412924d3c2804621a7cba1acb09a9d9bb3a7ff5a53cdc135549d68437f34a5f",
+        "videoSha256": "710c92ccd4e63489aef284ed15f9075b74bfc1575143f196fa8614b6a24fee90"
+      },
+      {
+        "id": "motion.crane-up",
+        "modelGroup": "elder",
+        "movement": "crane-up",
+        "image": "previews/motion/motion.crane-up.webp",
+        "video": "previews/motion/motion.crane-up.mp4",
+        "imageSha256": "ca3da0f4f04f922c05226babb62561b8bfa6453b2e78a6fab440866f5652e7ee",
+        "videoSha256": "fecea9b33fb23bcdb30a1a8e74f57694be59a192471b76c1ff534eab7e03ab4b"
+      },
+      {
+        "id": "motion.crane-down",
+        "modelGroup": "elder",
+        "movement": "crane-down",
+        "image": "previews/motion/motion.crane-down.webp",
+        "video": "previews/motion/motion.crane-down.mp4",
+        "imageSha256": "40f81f76e54632d7e246d605fe976d5533d9d1d07eabb116d7b38f3d6d4f6f19",
+        "videoSha256": "9ada27e93d31cc60025a53226df714ebd5505d4ad09505baa3efb3c5b608551b"
+      },
+      {
+        "id": "motion.drone-forward",
+        "modelGroup": "athletic",
+        "movement": "drone-forward",
+        "image": "previews/motion/motion.drone-forward.webp",
+        "video": "previews/motion/motion.drone-forward.mp4",
+        "imageSha256": "3c16ce0d9f0a41378170c1a3626944909b84f1f99f84dc44b22d45e7af120d09",
+        "videoSha256": "4efe0f159f226ff0c81c1a693135e73906f89c214c6b743357ca61eb146c6545"
+      },
+      {
+        "id": "motion.drone-backward",
+        "modelGroup": "athletic",
+        "movement": "drone-backward",
+        "image": "previews/motion/motion.drone-backward.webp",
+        "video": "previews/motion/motion.drone-backward.mp4",
+        "imageSha256": "7e3e8ad4fa60925ab9577a7f8e9e88444e95f3ccc946acc968b0154c485e632d",
+        "videoSha256": "e6b0100d1fc50a00ff0bbb654d1d2905ce8ba98705c9baeb371f0294f7f69167"
+      },
+      {
+        "id": "motion.drone-rise-reveal",
+        "modelGroup": "elder",
+        "movement": "drone-rise-reveal",
+        "image": "previews/motion/motion.drone-rise-reveal.webp",
+        "video": "previews/motion/motion.drone-rise-reveal.mp4",
+        "imageSha256": "580f7fa89a3f654f0508f2e987f40735bc3cf7694ed327e49793e7e8db292cc2",
+        "videoSha256": "6bd9db8fc45c9ce366ca7b0ae92707d46463458a0803142315077ec6f861830e"
+      },
+      {
+        "id": "motion.fpv-flight",
+        "modelGroup": "athletic",
+        "movement": "fpv-flight",
+        "image": "previews/motion/motion.fpv-flight.webp",
+        "video": "previews/motion/motion.fpv-flight.mp4",
+        "imageSha256": "c21162336668ce379d702e8beafc114c05926a996d86d9ec059126b725004b53",
+        "videoSha256": "6f428103a9888b1e673a70301f5df8daf53844071e8051a98bce023d5a9eb7cb"
+      },
+      {
+        "id": "motion.fly-through",
+        "modelGroup": "athletic",
+        "movement": "fly-through",
+        "image": "previews/motion/motion.fly-through.webp",
+        "video": "previews/motion/motion.fly-through.mp4",
+        "imageSha256": "8789802c7c1fe030c54e2205fc79db95af1eaac53a4257c451ca5a0d47fd6a4e",
+        "videoSha256": "700ee3379ef71f978c593f07c20e61fcf44409155981ff61038be8ec4550a05d"
+      },
+      {
+        "id": "motion.pass-by",
+        "modelGroup": "athletic",
+        "movement": "pass-by",
+        "image": "previews/motion/motion.pass-by.webp",
+        "video": "previews/motion/motion.pass-by.mp4",
+        "imageSha256": "6a3ffbe512b0ac746b1b3b302ac85bc7cae6d41b47da1ff144d60054e0d573cf",
+        "videoSha256": "1e7246a55778fd71e772435ae0c1aee915801bf583a456aa9c29f251decf424c"
+      },
+      {
+        "id": "motion.pov-walk",
+        "modelGroup": "athletic",
+        "movement": "pov-walk",
+        "image": "previews/motion/motion.pov-walk.webp",
+        "video": "previews/motion/motion.pov-walk.mp4",
+        "imageSha256": "5d0d170f5a1548bb2aa0a7daf812b6e822667edc76f8bfa467e460e05628cae9",
+        "videoSha256": "2622a005a62aced0353c919efd8fe053d96d2c9ed76176b34cd9699f3bb9213f"
+      },
+      {
+        "id": "motion.spiral-up",
+        "modelGroup": "athletic",
+        "movement": "spiral-up",
+        "image": "previews/motion/motion.spiral-up.webp",
+        "video": "previews/motion/motion.spiral-up.mp4",
+        "imageSha256": "aa439dfe76cfc9e3652bafbe847fc88d9482f034d6a13c195393d4a059893e19",
+        "videoSha256": "6df8d5cecc9373a6a174aa98e3b2248abc77146fa2132260346720eb7c2fcd6f"
+      }
+    ],
+    "boundVideos": 49
+  }
+}

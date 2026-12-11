@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.atlas-cache/
+dist/
+dist-public/
+outputs/
+*.blend1
+/libraries/style-prompts/style-prompts.aigclibrary/

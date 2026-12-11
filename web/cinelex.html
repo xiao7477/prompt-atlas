@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f6fc" />
+    <script>
+      (() => {
+        let theme;
+        try { theme = localStorage.getItem('prompt-atlas-theme'); } catch {}
+        const dark = theme === 'dark' || (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        if (dark) document.querySelector('meta[name="theme-color"]').content = '#0d0b0e';
+      })();
+    </script>
+    <meta name="description" content="组合相机、镜头、光影和运镜预设，生成可复制的提示词。" />
+    <title>CineLex 原子预设 | Prompt Atlas</title>
+  </head>
+  <body data-page="cinelex">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
