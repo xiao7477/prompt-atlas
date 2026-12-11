@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  ArrowDown, ArrowUpRight, ChevronDown, Download, Expand, LockKeyhole, Pencil, RotateCcw, SlidersHorizontal,
+  ArrowDown, ArrowUpRight, ChevronDown, ChevronLeft, ChevronRight, Download, Expand, LockKeyhole, Pencil, RotateCcw, SlidersHorizontal,
 } from 'lucide-react';
 import { applyStyleFacets, matchesSearch, normalizeAspectRatio, renderTemplate, styleFacets, templateParts } from './prompt-model';
 import { asset, CopyButton, DownloadFile, Overlay, SearchField, SourceLink, Status, useLibrary } from './ui';
@@ -10,6 +10,7 @@ const featuredIds = [
   '4836449455b74dbb88165a018c1770cc',
   '74dcb1fe62d144e09d52eccd2193f05e',
 ];
+const stylesPerPage = 12;
 
 function StyleHero({ styles, onOpen }) {
   const featured = featuredIds.map((id) => styles.find((item) => item.id === id)).filter(Boolean);
@@ -55,6 +56,24 @@ function StyleCard({ style, onOpen }) {
       </button>
     </div>
   </article>;
+}
+
+function StylePagination({ page, pageCount, onChange }) {
+  return <nav className="style-pagination" aria-label="风格提示词分页">
+    <button className="button secondary" type="button" disabled={page === 1} onClick={() => onChange(page - 1)}>
+      <ChevronLeft size={16} aria-hidden="true"/>上一页
+    </button>
+    <div className="select-control">
+      <select aria-label="跳转到页码" value={page} onChange={(event) => onChange(Number(event.target.value))}>
+        {Array.from({ length: pageCount }, (_, index) => <option key={index + 1} value={index + 1}>
+          第 {index + 1} / {pageCount} 页
+        </option>)}
+      </select>
+    </div>
+    <button className="button secondary" type="button" disabled={page === pageCount} onClick={() => onChange(page + 1)}>
+      下一页<ChevronRight size={16} aria-hidden="true"/>
+    </button>
+  </nav>;
 }
 
 function AspectRatio({ label, options, value, onChange }) {
@@ -293,15 +312,17 @@ function currentStyle() {
 
 export function Styles() {
   const load = useLibrary('library/styles.json');
-  const [search, setSearch] = useState('');
-  const [facet, setFacet] = useState('');
-  const [folder, setFolder] = useState('');
-  const [sort, setSort] = useState('recent');
+  const [{ search, facet, folder, sort }, setFilters] = useState({ search: '', facet: '', folder: '', sort: 'recent' });
+  const [page, setPage] = useState(1);
   const [opened, setOpened] = useState(currentStyle);
+  const libraryHeading = useRef(null);
   const styles = useMemo(() => (load.data?.styles || []).map(applyStyleFacets), [load.data]);
   const found = styles.filter((item) => (!facet || item.facets.includes(facet)) &&
     (!folder || item.folderId === folder) && matchesSearch(item.text, search));
   if (sort === 'title') found.sort((a, b) => a.title.localeCompare(b.title, 'zh-CN'));
+  const pageCount = Math.ceil(found.length / stylesPerPage);
+  const firstStyle = (page - 1) * stylesPerPage;
+  const visibleStyles = found.slice(firstStyle, firstStyle + stylesPerPage);
   const inUse = new Set(styles.map((item) => item.folderId));
   const folders = (load.data?.folders || []).filter((item) => inUse.has(item.id));
 
@@ -310,6 +331,17 @@ export function Styles() {
     addEventListener('popstate', onPop);
     return () => removeEventListener('popstate', onPop);
   }, []);
+
+  function updateFilters(changes) {
+    setFilters((filters) => ({ ...filters, ...changes }));
+    setPage(1);
+  }
+
+  function goToPage(nextPage) {
+    setPage(nextPage);
+    libraryHeading.current.focus({ preventScroll: true });
+    libraryHeading.current.scrollIntoView({ block: 'start' });
+  }
 
   function open(id) {
     const url = new URL(location.href);
@@ -335,19 +367,19 @@ export function Styles() {
     <StyleHero styles={styles} onOpen={open}/>
     <section id="style-library" className="style-library" aria-labelledby="library-title">
       <div className="library-top">
-        <div><h2 id="library-title">浏览风格</h2><p className="result-count" aria-live="polite">{found.length} / {styles.length} 条风格</p></div>
+        <div><h2 id="library-title" ref={libraryHeading} tabIndex={-1}>浏览风格</h2><p className="result-count" aria-live="polite">{found.length} / {styles.length} 条风格</p></div>
         <div className="library-controls">
-          <SearchField value={search} onChange={setSearch} placeholder="搜索风格或标签"/>
+          <SearchField value={search} onChange={(value) => updateFilters({ search: value })} placeholder="搜索风格或标签"/>
           {folders.length > 1 && <label className="select-control">
             <SlidersHorizontal size={16}/>
-            <select aria-label="目录" value={folder} onChange={(event) => setFolder(event.target.value)}>
+            <select aria-label="目录" value={folder} onChange={(event) => updateFilters({ folder: event.target.value })}>
               <option value="">全部目录</option>
               {folders.map((item) => <option key={item.id} value={item.id}>{item.name}</option>)}
             </select>
           </label>}
           <label className="select-control sort">
             <SlidersHorizontal size={16}/>
-            <select aria-label="排序" value={sort} onChange={(event) => setSort(event.target.value)}>
+            <select aria-label="排序" value={sort} onChange={(event) => updateFilters({ sort: event.target.value })}>
               <option value="recent">最近收录</option><option value="title">按名称</option>
             </select>
           </label>
@@ -355,11 +387,12 @@ export function Styles() {
       </div>
       <div className="facet-bar" role="group" aria-label="按视觉特征筛选">
         {[{ id: '', title: '全部风格' }, ...styleFacets].map((item) =>
-          <button type="button" className="pill" key={item.id} aria-pressed={facet === item.id} onClick={() => setFacet(item.id)}>{item.title}</button>)}
+          <button type="button" className="pill" key={item.id} aria-pressed={facet === item.id} onClick={() => updateFilters({ facet: item.id })}>{item.title}</button>)}
       </div>
-      {found.length ? <div className="style-grid">{found.map((item) => <StyleCard key={item.id} style={item} onOpen={open}/>)}</div> :
+      {found.length ? <div className="style-grid">{visibleStyles.map((item) => <StyleCard key={item.id} style={item} onOpen={open}/>)}</div> :
         <div className="empty-state"><p>没有匹配的风格。</p>
-          <button type="button" className="button secondary" onClick={() => { setSearch(''); setFacet(''); setFolder(''); }}>清除筛选</button></div>}
+          <button type="button" className="button secondary" onClick={() => updateFilters({ search: '', facet: '', folder: '' })}>清除筛选</button></div>}
+      {pageCount > 1 && <StylePagination page={page} pageCount={pageCount} onChange={goToPage}/>}
     </section>
     {opened && <StyleDialog id={opened} onClose={close}/>}
   </main>;
