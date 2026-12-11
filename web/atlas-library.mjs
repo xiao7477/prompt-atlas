@@ -192,16 +192,19 @@ function serveFile(request, response, path, type) {
   else createReadStream(path, { start, end }).on('error', () => response.destroy()).pipe(response);
 }
 
-export function atlasLibrary() {
+export function atlasLibrary({ styleSnapshot } = {}) {
   let state;
   let output;
   function library() {
-    const signature = [join(styleRoot, 'library.json'), join(styleRoot, 'index.json'), join(cinelexRoot, 'creative-presets-v2.json')]
+    const styleFiles = styleSnapshot
+      ? [join(styleSnapshot, 'library/styles.json')]
+      : [join(styleRoot, 'library.json'), join(styleRoot, 'index.json')];
+    const signature = [...styleFiles, join(cinelexRoot, 'creative-presets-v2.json')]
       .map((path) => statSync(path).mtimeMs).join(':');
     if (state?.signature === signature) return state;
     const json = new Map(), files = new Map(), thumbs = new Map();
-    const publicBuild = Boolean(output) && process.env.ATLAS_PUBLIC_BUILD === '1';
-    styleData(json, files, thumbs, publicBuild);
+    const publicBuild = Boolean(output) && (Boolean(styleSnapshot) || process.env.ATLAS_PUBLIC_BUILD === '1');
+    if (!styleSnapshot) styleData(json, files, thumbs, publicBuild);
     cinelexData(json, files, publicBuild);
     state = { signature, json, files, thumbs };
     return state;

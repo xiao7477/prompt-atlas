@@ -1,6 +1,6 @@
 # Prompt Atlas 网页预览
 
-两个页面读取 Prompt Atlas 项目中的真实库数据。风格提示词读取 Workbench 风格库软链接，CineLex 读取本地预设数据和预览文件。
+两个页面读取 Prompt Atlas 项目中的真实库数据。CineLex 读取本地预设数据和预览文件。风格提示词可以读取 Workbench 软链接或解压后的 [GitHub 下载包](https://github.com/xiao7477/prompt-atlas/releases)。
 
 ```sh
 npm ci
@@ -19,3 +19,7 @@ npm run dev
 如需在网页顶部提供源文件下载，在构建环境设置 `VITE_ATLAS_DOWNLOAD_URL`，值为公开的 GitHub Releases 地址。
 
 如需切换来源，可用 `ATLAS_STYLE_LIBRARY` 指定风格库，或用 `ATLAS_PROJECT_ROOT` 指定包含 `libraries/` 的项目根目录。
+
+## Cloudflare Pages
+
+在 `web/` 运行 `npm ci && npm run build:pages`，输出目录为 `dist-public`。构建使用 `pages-assets/` 中的风格预览数据，并写入 Prompt Atlas 的 Releases 下载链接。工作台风格库更新后，在 `web/` 运行 `npm run stage:styles` 刷新预览数据，将变更随源码提交。原始 PNG 随 Style Prompts 下载包更新。

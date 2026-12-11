@@ -9,7 +9,7 @@ Prompt Atlas 收录可组合的 CineLex 原子预设和 Style Prompts 风格提�
 | 三维制作工程 | [Blender 场景与重建说明](libraries/cinelex/projects/motion-scene/)，含 3 份场景、4 个角色及使用的环境素材 |
 | 网页源码 | [构建说明](web/README.md)，支持浏览、筛选、组合和复制提示词 |
 
-到 [GitHub Releases](https://github.com/xiao7477/prompt-atlas-public/releases) 获取独立库文件。Release 的 **Source code (zip)** 包含整个仓库文件及三维工程。
+到 [GitHub Releases](https://github.com/xiao7477/prompt-atlas/releases) 获取独立库文件。Release 的 **Source code (zip)** 包含整个仓库文件及三维工程。
 
 ## 本地看网页
 
@@ -21,10 +21,8 @@ Prompt Atlas 收录可组合的 CineLex 原子预设和 Style Prompts 风格提�
    npm run dev
    ```
 
-3. 打开终端打印的地址。构建静态部署产物可运行：
+3. 打开终端打印的地址。
 
-   ```sh
-   ATLAS_PUBLIC_BUILD=1 VITE_ATLAS_DOWNLOAD_URL=https://github.com/xiao7477/prompt-atlas-public/releases npm run build -- --outDir dist-public
-   ```
+Cloudflare Pages 连接此仓库的 `main` 分支，将根目录设为 `web`，构建命令设为 `npm ci && npm run build:pages`，输出目录设为 `dist-public`，并设置 `SKIP_DEPENDENCY_INSTALL=1`。构建直接使用仓库中的网页预览数据，原始 PNG 可从同仓库的 Releases 下载。
 
 第三方示例和素材的来源及许可见对应预设数据、风格条目与[三维资产说明](libraries/cinelex/projects/motion-scene/README.md#素材来源)。

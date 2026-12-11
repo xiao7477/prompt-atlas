@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite --host 127.0.0.1 --strictPort",
     "build": "vite build",
+    "build:pages": "ATLAS_PAGES=1 VITE_ATLAS_DOWNLOAD_URL=https://github.com/xiao7477/prompt-atlas/releases vite build --outDir dist-public",
+    "stage:styles": "ATLAS_PUBLIC_BUILD=1 vite build --outDir dist-public && python3 ../scripts/stage_style_web_assets.py",
     "preview": "vite preview --host 127.0.0.1 --strictPort"
   },
   "dependencies": {
